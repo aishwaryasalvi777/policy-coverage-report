@@ -2,6 +2,8 @@
 
 Upload a renters insurance policy (PDF) and get a plain-English report: **what's covered, what isn't, the catches, and what the policy never mentions**. Every line is backed by an exact clause that code has verified against the PDF, and you can click it to see it highlighted in the policy. Ask "am I covered if…?" and get covered / not covered / partly / **can't determine**. The tool refuses rather than guesses.
 
+> **Video walkthrough: [watch on Google Drive](https://drive.google.com/file/d/1iPiay2wIazR_x4GqKhx6ouiM-Hz0onjr/view?usp=drive_link)**
+
 > **Live demo: <https://policy-coverage-report.onrender.com>** (public demo: the saved AI reports for the three sample policies, plus the no-AI Basic mode for anything you upload; Live AI is switched off there. The free host sleeps when idle, so the first load can take up to a minute.)
 
 > Prototype for the MiraFlores AI Engineer case study. The 4-page explanation is [docs/WRITEUP.md](docs/WRITEUP.md). Every decision, with its reason and assumption, is in [docs/DECISIONS.md](docs/DECISIONS.md).

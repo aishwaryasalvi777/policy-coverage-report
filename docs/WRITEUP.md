@@ -2,7 +2,7 @@
 
 **MiraFlores AI Engineer (Tax) take-home · Aishvarya**
 
-Live prototype: <https://policy-coverage-report.onrender.com> · Source code and README: <https://github.com/aishwaryasalvi777/policy-coverage-report>
+Live prototype: <https://policy-coverage-report.onrender.com> · Video walkthrough: [Google Drive](https://drive.google.com/file/d/1iPiay2wIazR_x4GqKhx6ouiM-Hz0onjr/view?usp=drive_link) · Source code and README: <https://github.com/aishwaryasalvi777/policy-coverage-report>
 
 ## 1. Three problems
 
