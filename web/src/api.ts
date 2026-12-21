@@ -1,5 +1,25 @@
 import type { Compare, JobEventsResponse, JobSummary, LibraryEntry, PageMeta, QAResult, Report, Sample, Status } from "./types";
 
+// --- own API key (kept in this browser tab only) + login -----------------------------------
+// sessionStorage: survives a reload, gone when the tab closes or on Log out. Never sent anywhere
+// but this app's own /api, in the X-Anthropic-Key header.
+const KEY_STORE = "pr_own_api_key";
+export const getOwnKey = () => sessionStorage.getItem(KEY_STORE);
+export const setOwnKey = (k: string | null) => (k ? sessionStorage.setItem(KEY_STORE, k) : sessionStorage.removeItem(KEY_STORE));
+
+let onUnauthorized: () => void = () => {};
+export const setUnauthorizedHandler = (fn: () => void) => (onUnauthorized = fn);
+
+function fetch(input: string, init: RequestInit = {}): Promise<Response> {
+  const headers = new Headers(init.headers);
+  const key = getOwnKey();
+  if (key) headers.set("X-Anthropic-Key", key);
+  return window.fetch(input, { ...init, headers, credentials: "same-origin" }).then((r) => {
+    if (r.status === 401 && !input.startsWith("/api/login")) onUnauthorized();
+    return r;
+  });
+}
+
 async function json<T>(res: Response): Promise<T> {
   if (!res.ok) {
     let msg = `${res.status} ${res.statusText}`;
@@ -62,3 +82,10 @@ export const listJobs = () => fetch("/api/jobs").then((r) => json<JobSummary[]>(
 export const jobEvents = (id: string, after: number) =>
   fetch(`/api/jobs/${id}?after=${after}`).then((r) => json<JobEventsResponse>(r));
 export const cancelJob = (id: string) => post(`/api/jobs/${id}/cancel`, {}).then((r) => json<{ cancelling: boolean }>(r));
+
+// --- session ---------------------------------------------------------------------------
+export type Session = { auth_required: boolean; logged_in: boolean };
+export const getSession = () => fetch("/api/session").then((r) => json<Session>(r));
+export const login = (username: string, password: string) =>
+  post("/api/login", { username, password }).then((r) => json<{ logged_in: boolean }>(r));
+export const logout = () => post("/api/logout", {}).then((r) => json<{ logged_in: boolean }>(r));

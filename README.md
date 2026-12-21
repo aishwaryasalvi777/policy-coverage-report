@@ -14,9 +14,19 @@ make samples             # downloads the missing public samples (the Allstate PD
 make serve               # http://localhost:8000
 ```
 
-Open <http://localhost:8000>. Pick a sample, or drop in a PDF. `make test` runs the 62 tests; they never call an AI and never need a key.
+Open <http://localhost:8000>. Pick a sample, or drop in a PDF. `make test` runs the 72 tests; they never call an AI and never need a key.
 
 The built web UI is committed (`web/dist`). **Node is only needed to change the UI**: `make build-web` (Node 18+).
+
+## Login and "use your own API key" (hosted demo only)
+
+The hosted demo can be put behind a **temporary single-user login**: set `APP_USER` and `APP_PASSWORD` as secrets on the host. With them unset (and always when you run it locally) there is no login and nothing changes.
+
+After logging in, switch on **Own API key** in the header and paste an Anthropic API key. Live AI then runs on that key, and its results are saved like any other AI result.
+- The key is kept in the browser tab only (`sessionStorage`). It goes to this app's server with each AI request (`X-Anthropic-Key` header, over HTTPS), is used for that request and the job it starts, and is never written to disk or logged.
+- **Log out** removes the key from the tab and ends the session. It is refused while an analysis is running, because that run may be using the key.
+- On a public host, a pasted key is accepted only when the login is on.
+- This is a stopgap for sharing a demo with a small team: one shared login, no per-person accounts, no password reset. Use a key with a spending limit.
 
 ## Three tiers, always labelled
 
@@ -78,7 +88,7 @@ Model per job (set in one place, `backend/policy_report/config.py`):
 
 | | |
 |---|---|
-| **Implemented and tested** | the whole pipeline; the verifier; Basic mode; saved results with Re-run; background jobs with Stop; Activity; the reports list with delete; Q&A; the AI review of a Basic report; the React UI; the plain-chat baseline test; 62 tests |
+| **Implemented and tested** | the whole pipeline; the verifier; Basic mode; saved results with Re-run; background jobs with Stop; Activity; the reports list with delete; Q&A; the AI review of a Basic report; the React UI; the plain-chat baseline test; 72 tests |
 | **Stand-in** | **Live AI runs through the local Claude Code CLI** (`claude -p`), because no API key was available. The code path for the Anthropic API (streaming, server-side fallbacks, prompt caching) is written against the SDK's signatures but **has not been run against the real API**. Every number in this repo came from the CLI path |
 | **Synthetic data** | `synthetic_renters.pdf` is fictional and labelled so on every page. The other samples are public documents |
 | **Deferred** | OCR for scans; other policy types; policy comparison, renewal diff, the agent/business version, claim-denial checks; sign-in and multiple users; a persistent job queue (jobs are forgotten on restart; reports and saved AI results are kept); the "AI reviews the Basic rules" side report (specified in `CLAUDE.md`) |
@@ -94,7 +104,7 @@ Model per job (set in one place, `backend/policy_report/config.py`):
 
 ## Tests
 
-`make test` (62 tests, ~10 s, free): the verifier (including the attacks a separate review found: a dropped "not", a changed dollar figure, a match starting inside a word, an amount written in words), the Q&A guard, Basic mode, the three tiers and the Offline backup, one-call-per-result under concurrent requests (3 simultaneous Re-runs → 1 call), Stop really ending a process, the whole HTTP API end to end (offline), delete, and **sample integrity** (every AI sample still has a saved result under its current bytes; `make samples` never changes a sample).
+`make test` (72 tests, ~10 s, free): the verifier (including the attacks a separate review found: a dropped "not", a changed dollar figure, a match starting inside a word, an amount written in words), the Q&A guard, Basic mode, the three tiers and the Offline backup, one-call-per-result under concurrent requests (3 simultaneous Re-runs → 1 call), Stop really ending a process, the whole HTTP API end to end (offline), delete, and **sample integrity** (every AI sample still has a saved result under its current bytes; `make samples` never changes a sample).
 
 ## Dependencies
 

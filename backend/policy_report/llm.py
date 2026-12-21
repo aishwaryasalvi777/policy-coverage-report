@@ -103,7 +103,8 @@ def _usage(u) -> dict:
 def _call_api(step, output_model, system, content, stream, step_name):
     import anthropic
 
-    client = anthropic.Anthropic(max_retries=3)
+    # The user's own key (if they pasted one) is used for this call only, never stored.
+    client = anthropic.Anthropic(api_key=config.user_key() or None, max_retries=3)
     kwargs: dict = {
         "model": step.model,
         "max_tokens": step.max_tokens,

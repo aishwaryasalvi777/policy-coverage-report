@@ -1,9 +1,11 @@
-# Public demo image: the API + the built web UI, with Live AI switched off.
+# Public demo image: the API + the built web UI. Live AI is off (POLICY_REPORT_PUBLIC=1), except
+# for a logged-in user who pastes their own API key (needs APP_USER/APP_PASSWORD set on the host).
+# No server key and no Claude CLI are in this image, so nothing else can make an AI call.
 FROM python:3.12-slim
 
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy PYTHONUNBUFFERED=1 \
-    POLICY_REPORT_PUBLIC=1 POLICY_REPORT_OFFLINE=1
+    POLICY_REPORT_PUBLIC=1
 WORKDIR /app
 
 # dependencies first (cached unless pyproject/uv.lock change)

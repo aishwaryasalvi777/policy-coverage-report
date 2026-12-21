@@ -6,3 +6,10 @@ services:
     plan: free
     healthCheckPath: /api/status
     autoDeploy: true
+    envVars:
+      # Temporary single-user login + "use my own API key". Set these as secrets in the Render
+      # dashboard (never in this file). Leave them unset and the demo stays open, with Live AI off.
+      - key: APP_USER
+        sync: false
+      - key: APP_PASSWORD
+        sync: false

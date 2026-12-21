@@ -78,7 +78,8 @@ class JobManager:
     ) -> tuple[Job, bool]:  # fmt: skip
         """Start a job, or return the running one for the same request. (job, attached?)"""
         sha = hashlib.sha256(path.read_bytes()).hexdigest()
-        key = (sha, engine, rerun, offline)
+        # own_key: a run on the user's own key never attaches to one without it (or vice versa)
+        key = (sha, engine, rerun, offline, bool(config.user_key()))
         with self._lock:
             for j in self._jobs.values():
                 if j.key == key and j.status not in TERMINAL:

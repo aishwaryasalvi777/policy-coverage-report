@@ -78,6 +78,32 @@ def offline_forced() -> bool:
     )
 
 
+# --- Temporary single-user login + "use my own API key" ---------------------------------
+# The login is on only when both env vars are set (Render secrets); locally there is none.
+# The user's own key lives in their browser tab and arrives per request (X-Anthropic-Key);
+# it is held in this ContextVar for that request (and the job it starts) and never written.
+USER_API_KEY: ContextVar[str | None] = ContextVar("user_api_key", default=None)
+USER_KEY_HEADER = "x-anthropic-key"
+
+
+def auth_credentials() -> tuple[str, str] | None:
+    user, pw = os.environ.get("APP_USER", ""), os.environ.get("APP_PASSWORD", "")
+    return (user, pw) if user and pw else None
+
+
+def auth_enabled() -> bool:
+    return auth_credentials() is not None
+
+
+def own_key_allowed() -> bool:
+    """A public host accepts a visitor's own key only behind the login."""
+    return auth_enabled() or not public_demo()
+
+
+def user_key() -> str | None:
+    return USER_API_KEY.get() if own_key_allowed() else None
+
+
 def has_api_credentials() -> bool:
     """Best-effort check for Claude API credentials (key, token, or `ant auth login` profile)."""
     if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"):
@@ -98,7 +124,12 @@ def backend() -> str:
     """Which Claude backend live calls use: "api", "claude_cli" or "none" (cached only).
 
     POLICY_REPORT_BACKEND=api|claude_cli forces one; otherwise an API key wins, then the CLI.
+    A user's own key (sent with the request) means the API, even on the public demo.
     """
+    if FORCE_OFFLINE.get() or os.environ.get("POLICY_REPORT_OFFLINE", "0") == "1":
+        return "none"
+    if user_key():
+        return "api"
     if offline_forced():
         return "none"
     forced = os.environ.get("POLICY_REPORT_BACKEND")

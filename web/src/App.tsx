@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import * as api from "./api";
+import { LoginPage, LogoutButton, OwnKeyControl } from "./components/auth";
 import { Home } from "./components/home";
 import { ActivityButton, JobView } from "./components/jobs";
 import { ReportView } from "./components/report";
@@ -13,7 +14,28 @@ type View =
 type Toast = { id: string; text: string; docId?: string };
 
 export default function App() {
+  const [session, setSession] = useState<api.Session | null>(null);
+  useEffect(() => {
+    api.setUnauthorizedHandler(() => setSession({ auth_required: true, logged_in: false }));
+    api.getSession().then(setSession).catch(() => setSession({ auth_required: false, logged_in: true }));
+  }, []);
+  if (session === null) return null;
+  if (session.auth_required && !session.logged_in)
+    return <LoginPage onLoggedIn={() => setSession({ auth_required: true, logged_in: true })} />;
+  return (
+    <Main
+      authRequired={session.auth_required}
+      onLoggedOut={() => {
+        api.setOwnKey(null); // logging out removes the key from this tab
+        setSession({ auth_required: true, logged_in: false });
+      }}
+    />
+  );
+}
+
+function Main({ authRequired, onLoggedOut }: { authRequired: boolean; onLoggedOut: () => void }) {
   const [offline, setOffline] = useState(false);
+  const [keyVersion, setKeyVersion] = useState(0); // bumps when the own API key is added/removed
   const [status, setStatus] = useState<Status | null>(null);
   const [samples, setSamples] = useState<Sample[]>([]);
   const [library, setLibrary] = useState<LibraryEntry[]>([]);
@@ -27,6 +49,17 @@ export default function App() {
   viewRef.current = view;
 
   const live = !offline && !!status?.live_available;
+  const busy = jobs.some((j) => j.status === "running" || j.status === "queued");
+  const hasKey = !!api.getOwnKey();
+
+  const logout = async () => {
+    try {
+      await api.logout();
+      onLoggedOut();
+    } catch (e) {
+      toast(String((e as Error).message ?? e)); // e.g. a run started in another tab
+    }
+  };
   const toast = (text: string, docId?: string) => setToasts((t) => [...t, { id: `${Date.now()}${Math.random()}`, text, docId }]);
 
   const refreshLists = useCallback(() => {
@@ -36,7 +69,7 @@ export default function App() {
 
   useEffect(() => {
     api.getStatus(offline).then(setStatus).catch(() => setStatus(null));
-  }, [offline]);
+  }, [offline, keyVersion]);
   useEffect(refreshLists, [refreshLists]);
 
   // poll the job list: fast while something runs; tell the user when a background job finishes
@@ -125,6 +158,7 @@ export default function App() {
               onOpenReport={(d) => openReport(d)}
             />
             <ModeBadge live={live} status={status} offline={offline} />
+            {status?.own_key_allowed && <OwnKeyControl hasKey={hasKey} busy={busy} onChange={() => setKeyVersion((v) => v + 1)} />}
             <label className="flex items-center gap-2 text-sm select-none cursor-pointer">
               <span className={offline ? "text-slate-400" : "font-medium"}>Live</span>
               <button
@@ -137,6 +171,7 @@ export default function App() {
               </button>
               <span className={offline ? "font-medium" : "text-slate-400"}>Offline</span>
             </label>
+            {authRequired && <LogoutButton busy={busy} onLogout={logout} />}
           </div>
         </div>
       </header>
@@ -144,8 +179,13 @@ export default function App() {
       {status?.public_demo && (
         <div className="bg-sky-50 border-b border-sky-200 text-sm text-sky-900">
           <div className="mx-auto max-w-[1500px] px-6 py-2">
-            <b>Public demo.</b> Live AI is switched off here, so you see the saved AI reports for the three sample policies
-            and the no-AI Basic mode for anything you upload. Please don't upload private documents. The first load after a
+            <b>Public demo.</b>{" "}
+            {status.own_key
+              ? "Live AI is running on your own API key. "
+              : status.own_key_allowed
+                ? "Live AI is off until you switch on Own API key. Without it you see the saved AI reports for the three sample policies and the no-AI Basic mode for anything you upload. "
+                : "Live AI is switched off here, so you see the saved AI reports for the three sample policies and the no-AI Basic mode for anything you upload. "}
+            Please don't upload private documents. The first load after a
             quiet period can take up to a minute.
           </div>
         </div>
@@ -231,7 +271,7 @@ function ModeBadge({ live, status, offline }: { live: boolean; status: Status | 
   if (live)
     return (
       <span className="text-xs rounded-full bg-emerald-100 text-emerald-800 px-2.5 py-1">
-        Live AI · {status.backend === "claude_cli" ? "Claude CLI (temporary local backend)" : "Claude API"}
+        Live AI · {status.own_key ? "your own API key" : status.backend === "claude_cli" ? "Claude CLI (temporary local backend)" : "Claude API"}
       </span>
     );
   return (

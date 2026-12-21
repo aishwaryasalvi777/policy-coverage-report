@@ -18,22 +18,26 @@ without losing them, and any job can be stopped.
   GET    /api/docs/{doc_id}/meta|pdf        page sizes / original PDF
   GET    /api/docs/{doc_id}/questions       suggested questions + whether an AI answer is saved
   POST   /api/qa                            {doc_id, question, offline} → verdict + citations
+  GET    /api/session                       is a login required, and is this browser logged in
+  POST   /api/login | /api/logout           temporary single-user login (only if APP_USER/APP_PASSWORD set)
 offline=true on any request forces the backup mode: saved AI results + Basic rules, no AI calls.
+An X-Anthropic-Key header makes that request (and the job it starts) use the user's own key.
 """
 
 from __future__ import annotations
 
+import asyncio
 import hashlib
 from functools import lru_cache
 from pathlib import Path
 
 import pymupdf
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
-from fastapi.responses import FileResponse, Response
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import config, extractor, pipeline, qa, store
+from . import auth, config, extractor, pipeline, qa, store
 from .compare import compare
 from .jobs import TERMINAL, manager
 from .llm import ModelOutputError
@@ -66,6 +70,77 @@ def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def _valid_key_shape(key: str) -> bool:
+    return key.startswith("sk-ant-") and 20 <= len(key) <= 256 and key.isascii() and " " not in key
+
+
+@app.middleware("http")
+async def login_and_own_key(request: Request, call_next):
+    """1) Behind the login, every /api call except PUBLIC_PATHS needs a valid session cookie.
+    2) A user's own key travels in a header; it is put in a ContextVar for this request only
+    (the job it starts copies that context) and is never logged, stored or echoed back."""
+    if auth.needs_login(request.url.path) and not auth.valid(request.cookies.get(auth.COOKIE)):
+        return JSONResponse({"detail": "Please log in."}, status_code=401)
+    key = (request.headers.get(config.USER_KEY_HEADER) or "").strip()
+    if key and not _valid_key_shape(key):
+        return JSONResponse(
+            {"detail": "That doesn't look like an Anthropic API key (it should start sk-ant-)."},
+            status_code=400,
+        )
+    token = config.USER_API_KEY.set(key or None)
+    try:
+        return await call_next(request)
+    finally:
+        config.USER_API_KEY.reset(token)
+
+
+# --- login (temporary, single user) -----------------------------------------------------
+
+
+class LoginRequest(BaseModel):
+    username: str
+    password: str
+
+
+def _secure(request: Request) -> bool:
+    return request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https"
+
+
+@app.get("/api/session")
+def session(request: Request):
+    return {
+        "auth_required": config.auth_enabled(),
+        "logged_in": auth.valid(request.cookies.get(auth.COOKIE)),
+    }
+
+
+@app.post("/api/login")
+async def login(req: LoginRequest, request: Request):
+    if not config.auth_enabled():
+        return {"logged_in": True}
+    if not auth.check_password(req.username, req.password):
+        await asyncio.sleep(1)  # slows down password guessing
+        raise HTTPException(401, "Wrong username or password.")
+    resp = JSONResponse({"logged_in": True})
+    resp.set_cookie(
+        auth.COOKIE, auth.new_token(), max_age=auth.SESSION_S, httponly=True,
+        samesite="strict", secure=_secure(request),
+    )  # fmt: skip
+    return resp
+
+
+@app.post("/api/logout")
+def logout():
+    """Refused while anything runs: a running job may be using the key being logged out."""
+    if manager.active():
+        raise HTTPException(
+            409, "An analysis is still running. Wait for it to finish, or stop it, then log out."
+        )
+    resp = JSONResponse({"logged_in": False})
+    resp.delete_cookie(auth.COOKIE)
+    return resp
+
+
 # --- status / samples / library ---------------------------------------------------------
 
 
@@ -75,6 +150,9 @@ def status(offline: bool = False):
     return {
         "backend": config.backend(),
         "live_available": config.live_mode(),
+        "own_key": config.user_key() is not None,
+        "own_key_allowed": config.own_key_allowed(),
+        "auth_required": config.auth_enabled(),
         "public_demo": config.public_demo(),
         "active_runs": manager.active(),
         "models": {
