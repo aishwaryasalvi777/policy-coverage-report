@@ -151,6 +151,18 @@ function Main({ authRequired, onLoggedOut }: { authRequired: boolean; onLoggedOu
             <div className="font-semibold text-lg leading-tight">Policy Coverage Report</div>
             <div className="text-xs text-slate-500">What your renters policy covers, what it doesn't, and the catches. Every line backed by a verified clause.</div>
           </button>
+          <button
+            onClick={goHome}
+            aria-current={view.kind === "home" ? "page" : undefined}
+            className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+              view.kind === "home" ? "bg-slate-100 text-slate-900" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+            }`}
+          >
+            <svg viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4" aria-hidden="true">
+              <path d="M10.7 2.3a1 1 0 0 0-1.4 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h3v-4h4v4h3a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .7-1.7l-7-7Z" />
+            </svg>
+            Home
+          </button>
           <div className="ml-auto flex items-center gap-3">
             <ActivityButton
               jobs={jobs}
@@ -221,6 +233,13 @@ function Main({ authRequired, onLoggedOut }: { authRequired: boolean; onLoggedOu
               else goHome();
             }}
           />
+        )}
+        {view.kind === "report" && (
+          <nav className="mb-4 flex items-center gap-2 text-sm" aria-label="Breadcrumb">
+            <button onClick={goHome} className="rounded-lg border bg-white px-3 py-1.5 hover:bg-slate-50">← Back to home</button>
+            <span className="text-slate-400">/</span>
+            <span className="truncate text-slate-600">{view.report.policy_name || view.report.filename}</span>
+          </nav>
         )}
         {view.kind === "report" && (
           <ReportView
