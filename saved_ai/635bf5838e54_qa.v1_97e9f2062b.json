@@ -1,0 +1,34 @@
+{
+  "key": "635bf5838e54_qa.v1_97e9f2062b",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:2862c07b14da280a|items:45df0f4ebe5126f7",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 528,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 10488,
+    "cost_usd": 0.09578,
+    "latency_ms": 6568
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on where the water came from. If a pipe burst or an appliance leaked upstairs, like a washing machine or water heater, your TV is covered at the cost of replacing it with the same make and model. That payout is capped at $2,500 for the TV and has $500 taken off. If the water came from a leaking roof or an overflow, like an overfilled bathtub, it's not covered. Sewage backup or heavy rain is only covered if you bought the Water Backup or Bad Weather add-on.",
+    "cited_item_ids": [
+      "i07",
+      "i06",
+      "i05",
+      "i11",
+      "i44",
+      "i10",
+      "i42",
+      "i39",
+      "i58"
+    ],
+    "ask_agent": "If the water came from my upstairs neighbor overfilling their bathtub or sink, does the overflow exclusion still apply, since I didn't cause it?"
+  }
+}

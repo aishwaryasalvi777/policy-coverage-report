@@ -1,0 +1,27 @@
+{
+  "key": "635bf5838e54_qa.v1_750f389433",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:ceaebd8ea37260c8|items:45df0f4ebe5126f7",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 583,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 10481,
+    "cost_usd": 0.09682,
+    "latency_ms": 8158
+  },
+  "output": {
+    "verdict": "not_covered",
+    "explanation": "This policy covers only Jane Doe, and it pays for stolen things that \"you own\" (i01, i06). Your roommate owns the bike and isn't on the policy, so the theft isn't covered, even though it was taken from your shared apartment. People who live permanently at 5 Crosby St. can be added to the policy, so your roommate could be added to protect their things in the future.",
+    "cited_item_ids": [
+      "i01",
+      "i06"
+    ],
+    "ask_agent": null
+  }
+}

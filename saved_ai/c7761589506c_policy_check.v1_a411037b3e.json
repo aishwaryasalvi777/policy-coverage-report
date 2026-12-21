@@ -1,0 +1,24 @@
+{
+  "key": "c7761589506c_policy_check.v1_a411037b3e",
+  "step": "policy_check",
+  "prompt_version": "policy_check.v1",
+  "extra_key": "",
+  "run": {
+    "step": "policy_check",
+    "model": "claude-haiku-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 175,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2037,
+    "cost_usd": 0.00065,
+    "latency_ms": 2130
+  },
+  "output": {
+    "is_insurance_policy": false,
+    "policy_type": "not_a_policy",
+    "confidence": 0.97,
+    "reason": "This is a marketing flyer for renters insurance (it says so itself, and labels itself a non-policy sample), not the policy wording."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "key": "ba61839898a2_qa.v1_53f5538a67",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:0207171354cd3d3e|items:6616ba6b7ae75670",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 942,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37175,
+    "cost_usd": 0.32021,
+    "latency_ms": 10549
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "Theft of your belongings is covered anywhere, including from your car, and computers are covered up to $5,000 in total after your deductible. For theft, this policy only pays after any other insurance that covers the theft. But the policy excludes devices that can run on a car's power while they are in the car, and since a laptop can use a car charger, Allstate might apply that rule to your laptop. If the exclusion doesn't apply, you're covered up to $5,000 after your deductible, but only if you report the theft to the police promptly. If it does apply, the laptop is not covered.",
+    "cited_item_ids": [
+      "i20",
+      "i63",
+      "i37",
+      "i46",
+      "i110",
+      "i64",
+      "i137"
+    ],
+    "ask_agent": "Does the exclusion for devices that can run on a car's power apply to a laptop stolen from my car, even if it wasn't plugged into the car?"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": "f6c4c2684e47_qa.v1_2a0bff8611",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:0207171354cd3d3e|items:c1d36d50e170c4b2",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 472,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 7615,
+    "cost_usd": 0.07139,
+    "latency_ms": 5502
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "Your policy covers theft of your belongings anywhere, but things stolen from a car are covered only if the car was locked and there are visible signs of a break-in. If you left it unlocked, or there's no sign of forced entry, you're not covered. If you are covered, laptops and other portable electronics are capped at $3,000 in total, you pay the first $500 yourself, and you have to report the theft to the police within 72 hours of finding out. If you use the laptop mainly for paid work, even a side gig, the most you'd get while it's away from your apartment is $250.",
+    "cited_item_ids": [
+      "i09",
+      "i12",
+      "i14",
+      "i22",
+      "i04",
+      "i39",
+      "i08",
+      "i21"
+    ],
+    "ask_agent": "If my laptop is stolen from my locked car, what proof of forced entry do you need, and would the $250 business limit apply if I sometimes use the laptop for paid work?"
+  }
+}

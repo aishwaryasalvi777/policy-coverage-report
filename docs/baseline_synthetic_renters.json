@@ -1,0 +1,290 @@
+{
+  "pdf": "synthetic_renters.pdf",
+  "model": "claude-opus-5-5",
+  "backend": "claude_cli",
+  "runs": [
+    {
+      "run": 1,
+      "seconds": 45.1,
+      "cost_usd": 0.12905,
+      "output_tokens": 5233,
+      "quotes": 47,
+      "quotes_not_in_pdf": [
+        "An unmarried partner who isn't a relative appears to fall outside the definition of",
+        "---\n\n## 3. What Is Covered\n\n### Coverage C: Personal Property (p. 1, Section 2)\n\n**Scope:** *",
+        "*\n\n**Covered perils (the complete list):** *",
+        "* in living expenses, not your total costs. For example, normal rent you would have paid anyway is not reimbursed.\n\n### Coverage E: Personal Liability (p. 2, Section 5)\n\n*",
+        "* The limit is $100,000 each occurrence (p. 1).\n\n### Coverage F: Medical Payments to Others (p. 2, Section 5)\n\n*",
+        "*\n\n**Catches:**\n- As written, Coverage F applies only to injuries **",
+        "** Injuries you cause elsewhere are not covered by this section.\n- The injured person must be there *",
+        "* and expenses must be incurred *",
+        "*\n\n---\n\n## 4. Special Limits (Sub-limits Inside Coverage C)\n\n**p. 1, Section 2,",
+        "* it is capped at **$250**, which is far below most laptops' value. Remote and hybrid workers should check this carefully.\n- **Jewelry:** the $1,500 cap applies to *theft*. Engagement rings and watches worth more than that are underinsured. Consider a scheduled-item endorsement.\n\n---\n\n## 5. What Is NOT Covered\n\n### Exclusions to Coverage C and D (p. 2, Section 4)\n\nThe opening wording matters: *",
+        "* This means that if an excluded cause plays **any** part in a loss, the whole loss can be denied, even if a covered peril also contributed.\n\n| # | Exclusion | Exact wording | What it means in practice |\n|---|---|---|---|\n| 1 | Flood | *",
+        "* | Storm surge is excluded even though windstorm is covered. Buy separate flood insurance if relevant. |\n| 2 | Earth movement | *",
+        "* | Earthquake requires a separate policy or endorsement. |\n| 3 | Sewer/drain backup | *",
+        "* | This is a common claim type, and it is not covered here. |\n| 4 | Slow leaks | *",
+        "* | Report leaks immediately. Long-running drips are excluded. |\n| 5 | Mold (partial) | *",
+        "* | Mold is covered only if it follows a covered burst or discharge, and only up to $2,000. |\n| 6 | Wear and tear | *",
+        "* | Appliances or electronics that simply fail are not covered. |\n| 7 | Pests | *",
+        "* | This likely includes bedbug and rodent damage. |\n| 8 | Intentional loss | *",
+        "* | Your car and its parts are not personal property under this policy. You need auto insurance. |\n\n### Exclusions to Coverage E and F (p. 2, Section 5)\n\n- **Business:** *",
+        "*\n  - This is broader than it sounds.",
+        "We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect"
+      ],
+      "gap_topics_mentioned": {
+        "flood": true,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": true,
+        "roommate_property": true,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": false,
+        "theft_from_vehicle": true,
+        "short_term_rental": false
+      },
+      "answer": "# Coverage Report: Harborline Mutual Renters Policy HR-1\n\n> **Note:** This document is marked on every page as a *\"SYNTHETIC SAMPLE — NOT A REAL INSURANCE POLICY.\"* This report reads it as if it were real, but it is not legal advice. For a real policy, confirm interpretations with the insurer or a licensed agent.\n\n**⚠️ Time-sensitive:** The policy period ends **\"12:01 a.m. January 1, 2027\"** (p. 1, Declarations). That is **11 days from today**. Check renewal status now.\n\n---\n\n## 1. Policy Snapshot\n\n| Coverage | Limit | Source |\n|---|---|---|\n| C – Personal Property | $20,000 | p. 1, Declarations |\n| D – Loss of Use | $6,000 | p. 1, Declarations |\n| E – Personal Liability | $100,000 each occurrence | p. 1, Declarations |\n| F – Medical Payments to Others | $1,000 each person | p. 1, Declarations |\n| Deductible | $500 per covered loss (Coverage C) | p. 1, Declarations |\n\n- **Named insured:** Sam Rivera. **Premises:** Apartment 4B, 12 Example Street, Springfield (p. 1, Declarations).\n- **Deductible wording:** *\"a deductible of $500 applies to each covered loss under Coverage C.\"* Every separate claim costs you $500 first.\n\n---\n\n## 2. Who Is Covered\n\n**p. 1, Section 1 (Definitions)**\n\n- *\"'You' and 'your' mean the named insured shown in the Declarations and the spouse of the named insured if a resident of the same household.\"*\n- *\"'Insured' means you and residents of your household who are your relatives, or other persons under the age of 21 who are in the care of you or a resident relative.\"*\n\n**Catches:**\n- **Roommates are excluded.** *\"A roommate who is not related to you is not an insured under this policy, and property owned by such a roommate is not covered.\"* A roommate needs their own policy.\n- **Unmarried partners:** only a *\"spouse\"* counts as \"you.\" An unmarried partner who isn't a relative appears to fall outside the definition of \"insured.\"\n\n---\n\n## 3. What Is Covered\n\n### Coverage C: Personal Property (p. 1, Section 2)\n\n**Scope:** *\"We cover personal property owned or used by an insured while it is anywhere in the world, against direct physical loss caused by the perils named below.\"*\n\n**Covered perils (the complete list):** *\"fire or lightning; smoke; windstorm or hail; theft; vandalism or malicious mischief; and sudden and accidental discharge of water or steam from within a plumbing, heating or air conditioning system or from a household appliance.\"*\n\n**Settlement:** *\"We pay the cost to repair or replace damaged property with property of like kind and quality, without deduction for depreciation…\"* This is replacement cost, which works in your favor, subject to the catch below.\n\n**Catches:**\n- **Named-perils only.** If a cause of loss isn't on the list above, it isn't covered. Examples of causes not listed include accidental drops or spills (such as a cracked phone screen), explosion, riot, falling objects, weight of ice or snow, and power surges.\n- **Water must be \"sudden and accidental\"** and come *\"from within a plumbing, heating or air conditioning system or from a household appliance.\"* Slow leaks are excluded separately (see Exclusion 4).\n- **You must replace before you get paid in full.** Payment is made *\"after the property is actually repaired or replaced.\"* You may need to buy replacements with your own money first.\n- **Theft from cars has strict conditions.** *\"Property stolen from an unattended motor vehicle is covered only if the vehicle was locked and there are visible marks of forced entry.\"* An unlocked car, or a break-in that leaves no marks, means no coverage.\n\n### Coverage D: Loss of Use (p. 2, Section 3)\n\n*\"If a loss covered under Coverage C makes the residence premises unfit to live in, we pay the necessary increase in living expenses you incur so that your household can maintain its normal standard of living, up to $6,000.\"*\n\n**Catches:**\n- Coverage D applies only if a **covered Coverage C loss** made the apartment unfit to live in. If you are displaced by a flood, an earthquake, or a government evacuation order, there is no Loss of Use coverage.\n- It pays only the *\"increase\"* in living expenses, not your total costs. For example, normal rent you would have paid anyway is not reimbursed.\n\n### Coverage E: Personal Liability (p. 2, Section 5)\n\n*\"If a claim is made or a suit is brought against an insured for damages because of bodily injury or property damage caused by an occurrence, we will pay up to our limit of liability for the damages for which the insured is legally liable.\"* The limit is $100,000 each occurrence (p. 1).\n\n### Coverage F: Medical Payments to Others (p. 2, Section 5)\n\n*\"We will pay the necessary medical expenses incurred within three years from the date of an accident causing bodily injury to a person on the residence premises with the permission of an insured, up to $1,000 each person.\"*\n\n**Catches:**\n- As written, Coverage F applies only to injuries **\"on the residence premises.\"** Injuries you cause elsewhere are not covered by this section.\n- The injured person must be there *\"with the permission of an insured,\"* and expenses must be incurred *\"within three years.\"*\n\n---\n\n## 4. Special Limits (Sub-limits Inside Coverage C)\n\n**p. 1, Section 2, \"Special limits of liability\"**\n\nThese limits *\"apply to each loss and do not increase the Coverage C limit.\"*\n\n| Item | Limit | Exact wording |\n|---|---|---|\n| Cash and gift cards | $200 | *\"a. $200 on money, bank notes, coins and gift cards.\"* |\n| Jewelry and watches (theft only) | $1,500 total | *\"b. $1,500 in total for loss by theft of jewelry, watches, furs and precious stones.\"* |\n| Business property at home | $2,500 | *\"c. $2,500 on property used primarily for business while on the residence premises.\"* |\n| Business property away from home | $250 | *\"d. $250 on property used primarily for business while away from the residence premises.\"* |\n| Laptops, tablets, cameras, and other portable electronics | $3,000 total | *\"e. $3,000 in total on laptops, tablets, cameras and other portable electronic equipment.\"* |\n\n**Catches:**\n- **Electronics:** a laptop, tablet, and camera together are capped at **$3,000 combined**. A single high-end setup can exceed this.\n- **Work laptop away from home:** if it's used *\"primarily for business,\"* it is capped at **$250**, which is far below most laptops' value. Remote and hybrid workers should check this carefully.\n- **Jewelry:** the $1,500 cap applies to *theft*. Engagement rings and watches worth more than that are underinsured. Consider a scheduled-item endorsement.\n\n---\n\n## 5. What Is NOT Covered\n\n### Exclusions to Coverage C and D (p. 2, Section 4)\n\nThe opening wording matters: *\"We do not cover loss caused directly or indirectly by any of the following, regardless of any other cause contributing to the loss.\"* This means that if an excluded cause plays **any** part in a loss, the whole loss can be denied, even if a covered peril also contributed.\n\n| # | Exclusion | Exact wording | What it means in practice |\n|---|---|---|---|\n| 1 | Flood | *\"Flood, surface water, waves, tidal water, or overflow of a body of water, whether or not driven by wind.\"* | Storm surge is excluded even though windstorm is covered. Buy separate flood insurance if relevant. |\n| 2 | Earth movement | *\"Earth movement, including earthquake, landslide, mudflow, sinkhole and volcanic eruption.\"* | Earthquake requires a separate policy or endorsement. |\n| 3 | Sewer/drain backup | *\"Water which backs up through sewers or drains, or which overflows from a sump pump.\"* | This is a common claim type, and it is not covered here. |\n| 4 | Slow leaks | *\"Continuous or repeated seepage or leakage of water or steam over a period of weeks, months or years.\"* | Report leaks immediately. Long-running drips are excluded. |\n| 5 | Mold (partial) | *\"Mold, fungus or wet rot. However, we do cover mold that results from a covered sudden and accidental discharge of water, up to $2,000.\"* | Mold is covered only if it follows a covered burst or discharge, and only up to $2,000. |\n| 6 | Wear and tear | *\"Wear and tear, deterioration, mechanical breakdown, or any quality in property that causes it to damage or destroy itself.\"* | Appliances or electronics that simply fail are not covered. |\n| 7 | Pests | *\"Birds, insects, rodents or other vermin.\"* | This likely includes bedbug and rodent damage. |\n| 8 | Intentional loss | *\"Any loss arising out of an act committed by or at the direction of an insured with the intent to cause a loss.\"* | |\n| 9 | Motor vehicles | *\"Motor vehicles, including their parts and equipment, other than vehicles used to service the residence premises.\"* | Your car and its parts are not personal property under this policy. You need auto insurance. |\n\n### Exclusions to Coverage E and F (p. 2, Section 5)\n\n- **Business:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the business activities of an insured.\"*\n  - This is broader than it sounds. \"Business\" is defined as *\"any full-time, part-time or occasional activity engaged in for money or other compensation\"* (p. 1, Section 1). Side gigs, occasional freelancing, and paid pet-sitting could all trigger this exclusion.\n- **Motor vehicles:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the ownership, maintenance or use of a motor vehicle.\"*\n\n---\n\n## 6. Conditions You Must Follow (Breaking These Can Cost You the Claim)\n\n**p. 2, Section 6 (Conditions)**\n\n- **Notice:** *\"In case of a loss you must give prompt notice to us…\"*\n- **Police report for theft within 72 hours:** *\"…in case of theft you must also notify the police within 72 hours of discovering the theft.\"* This is a hard deadline.\n- **Inventory:** *\"You must prepare an inventory of damaged personal property showing the quantity, description and actual value of each item, and show the damaged property to us as often as we reasonably require.\"* Keeping photos and receipts now will make this much easier. Don't throw away damaged items before the insurer has seen them.\n- **One-year deadline to sue:** *\"No action can be brought against us unless it is started within one year after the date of loss.\"* This is short. Don't let a disputed claim drag on past that point.\n- **Fraud voids everything:** *\"This entire policy is void if, whether before or after a loss, an insured has intentionally concealed or misrepresented any material fact or circumstance.\"* This covers the entire policy, not just the claim in question.\n- **Cancellation:** *\"We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect\"* (pp. 2–3, Section 6). The insurer can drop you for any reason with 30 days' notice.\n\n---\n\n## 7. Top Catches Checklist\n\n1. **Renewal:** the policy expires Jan 1, 2027, in 11 days (p. 1, Declarations).\n2. **Named perils only:** accidental damage is not covered (p. 1, Section 2).\n3. **$500 deductible** applies to each loss (p. 1, Declarations).\n4. **Electronics are capped at $3,000 total**, and **business property away from home at $250** (p. 1, Section 2).\n5. **Jewelry theft is capped at $1,500** (p. 1, Section 2).\n6. **No flood, earthquake, or sewer backup coverage** (p. 2, Section 4).\n7. **Any excluded cause can sink the whole claim** because of the \"regardless of any other cause\" wording (p. 2, Section 4).\n8. **Car break-ins require a locked car and visible forced entry** (p. 1, Section 2).\n9. **Replacement cost is paid only after you actually replace the items** (p. 1, Section 2).\n10. **Police report within 72 hours** for any theft (p. 2, Section 6).\n11. **You must sue within one year** of a loss (p. 2, Section 6).\n12. **Roommates and their property are not covered** (p. 1, Section 1).\n13. **Any paid side activity counts as \"business\"** and removes liability and medical coverage for it (p. 1, Section 1; p. 2, Section 5).\n\nIf you'd like, I can save this report as a file or turn it into a one-page summary."
+    },
+    {
+      "run": 2,
+      "seconds": 38.9,
+      "cost_usd": 0.09785,
+      "output_tokens": 4610,
+      "quotes": 46,
+      "quotes_not_in_pdf": [
+        "|\n| 6 | Wear & breakdown |",
+        "Fire damage to jewelry falls under the general $20,000 limit.\n\n7. **Water damage depends on the source.** A sudden pipe burst is covered. Flood, sewer backup, and slow leaks are excluded (p. 2, Section 4, items 1, 3, 4). Note the phrase *",
+        "* If an excluded cause contributes at all, the whole loss can be denied.\n\n8. **Loss of Use only follows a covered property loss** (p. 2, Section 3). If a flood or earthquake makes the apartment unlivable, Coverage D will not pay either.\n\n9. **Medical Payments apply only at your apartment.** The wording requires the injured person to be *",
+        "* (p. 2, Section 5).\n\n10. **The $500 deductible applies to every Coverage C loss** (p. 1, Declarations). Small claims, like a $400 bike, will pay nothing.\n\n---\n\n## 7. Your Obligations & Deadlines (p. 2–3, Section 6 – Conditions)\n\n- **Report thefts to police within 72 hours:** *",
+        "*\n- **Inventory requirement:** *",
+        "* Keep receipts and photos now.\n- 🚩 **One-year lawsuit deadline:** *",
+        "*\n- 🚩 **Misstatements void the entire policy:** *",
+        "*\n- **The insurer can cancel for any reason** (p. 2–3): *"
+      ],
+      "gap_topics_mentioned": {
+        "flood": true,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": true,
+        "roommate_property": true,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": false,
+        "theft_from_vehicle": true,
+        "short_term_rental": false
+      },
+      "answer": "# Coverage Report: Harborline Mutual Renters Policy HR-1\n\n**Named insured:** Sam Rivera · **Premises:** Apartment 4B, 12 Example Street, Springfield\n\n> ⚠️ **Time-sensitive:** The policy runs *\"12:01 a.m. January 1, 2026 to 12:01 a.m. January 1, 2027\"* (p. 1, Declarations). Today is December 21, 2026, so **coverage ends in about 11 days.** Confirm your renewal now.\n\n*Note: The document says it is a \"SYNTHETIC SAMPLE — NOT A REAL INSURANCE POLICY\" (p. 1 & p. 3). This report reads it as written. It is not legal advice.*\n\n---\n\n## 1. Limits at a Glance (p. 1, Declarations)\n\n| Coverage | Limit | Policy wording |\n|---|---|---|\n| C – Personal Property | $20,000 | \"Coverage C, Personal Property: limit of liability $20,000.\" |\n| D – Loss of Use | $6,000 | \"Coverage D, Loss of Use: limit of liability $6,000.\" |\n| E – Personal Liability | $100,000 per occurrence | \"Coverage E, Personal Liability: $100,000 each occurrence.\" |\n| F – Medical Payments | $1,000 per person | \"Coverage F, Medical Payments to Others: $1,000 each person.\" |\n| Deductible | $500 per loss | \"a deductible of $500 applies to each covered loss under Coverage C.\" |\n\n---\n\n## 2. Who Is Covered (p. 1, Section 1 – Definitions)\n\n- **You and your spouse:** *\"'You' and 'your' mean the named insured shown in the Declarations and the spouse of the named insured if a resident of the same household.\"*\n- **Relatives and minors in your care:** *\"'Insured' means you and residents of your household who are your relatives, or other persons under the age of 21 who are in the care of you or a resident relative.\"*\n- 🚩 **Roommates are not covered:** *\"A roommate who is not related to you is not an insured under this policy, and property owned by such a roommate is not covered.\"* An unrelated roommate needs their own policy. An unmarried partner may also fall outside these definitions.\n\n---\n\n## 3. What Is Covered\n\n### Coverage C – Personal Property (p. 1, Section 2)\n- **Worldwide coverage:** *\"We cover personal property owned or used by an insured while it is anywhere in the world, against direct physical loss caused by the perils named below.\"*\n- **Covered perils (only these):** *\"fire or lightning; smoke; windstorm or hail; theft; vandalism or malicious mischief; and sudden and accidental discharge of water or steam from within a plumbing, heating or air conditioning system or from a household appliance.\"*\n- **Replacement cost:** *\"We pay the cost to repair or replace damaged property with property of like kind and quality, without deduction for depreciation…\"*\n\n### Coverage D – Loss of Use (p. 2, Section 3)\n- *\"If a loss covered under Coverage C makes the residence premises unfit to live in, we pay the necessary increase in living expenses you incur so that your household can maintain its normal standard of living, up to $6,000.\"*\n\n### Coverage E – Personal Liability (p. 2, Section 5)\n- *\"If a claim is made or a suit is brought against an insured for damages because of bodily injury or property damage caused by an occurrence, we will pay up to our limit of liability for the damages for which the insured is legally liable.\"*\n\n### Coverage F – Medical Payments to Others (p. 2, Section 5)\n- *\"We will pay the necessary medical expenses incurred within three years from the date of an accident causing bodily injury to a person on the residence premises with the permission of an insured, up to $1,000 each person.\"*\n\n### Mold, with a cap (p. 2, Section 4, Exclusion 5)\n- *\"However, we do cover mold that results from a covered sudden and accidental discharge of water, up to $2,000.\"*\n\n---\n\n## 4. What Is Not Covered\n\n### Exclusions to Coverage C & D (p. 2, Section 4)\nThe section opens: *\"We do not cover loss caused directly or indirectly by any of the following, regardless of any other cause contributing to the loss:\"*\n\n| # | Exclusion | Exact wording |\n|---|---|---|\n| 1 | Flood | \"Flood, surface water, waves, tidal water, or overflow of a body of water, whether or not driven by wind.\" |\n| 2 | Earthquake / earth movement | \"Earth movement, including earthquake, landslide, mudflow, sinkhole and volcanic eruption.\" |\n| 3 | Sewer / drain backup | \"Water which backs up through sewers or drains, or which overflows from a sump pump.\" |\n| 4 | Slow leaks | \"Continuous or repeated seepage or leakage of water or steam over a period of weeks, months or years.\" |\n| 5 | Mold (except as above) | \"Mold, fungus or wet rot.\" |\n| 6 | Wear & breakdown | \"Wear and tear, deterioration, mechanical breakdown, or any quality in property that causes it to damage or destroy itself.\" |\n| 7 | Pests | \"Birds, insects, rodents or other vermin.\" |\n| 8 | Intentional acts | \"Any loss arising out of an act committed by or at the direction of an insured with the intent to cause a loss.\" |\n| 9 | Motor vehicles | \"Motor vehicles, including their parts and equipment, other than vehicles used to service the residence premises.\" |\n\n### Liability & Medical Payments Exclusions (p. 2, Section 5)\n- **Business:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the business activities of an insured.\"*\n- **Vehicles:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the ownership, maintenance or use of a motor vehicle.\"*\n\n### Perils that are not listed (my inference from p. 1, Section 2)\nThis is a **named-perils** policy, so anything not on the list is not covered. The list does **not** include explosion, riot, falling objects, weight of ice or snow, freezing of pipes, power surge, or accidental breakage. Ask the insurer if any of these matter to you.\n\n---\n\n## 5. Special Sub-Limits (p. 1, Section 2 – \"Special limits of liability\")\n\nThese *\"apply to each loss and do not increase the Coverage C limit\"*:\n\n| Item | Cap | Exact wording |\n|---|---|---|\n| Cash & gift cards | $200 | \"a. $200 on money, bank notes, coins and gift cards.\" |\n| Jewelry & watches (theft only) | $1,500 | \"b. $1,500 in total for loss by theft of jewelry, watches, furs and precious stones.\" |\n| Business property at home | $2,500 | \"c. $2,500 on property used primarily for business while on the residence premises.\" |\n| Business property away from home | **$250** | \"d. $250 on property used primarily for business while away from the residence premises.\" |\n| Electronics | $3,000 total | \"e. $3,000 in total on laptops, tablets, cameras and other portable electronic equipment.\" |\n\n---\n\n## 6. Catches to Watch Out For 🚩\n\n1. **Car break-ins need proof of forced entry** (p. 1, Section 2): *\"Property stolen from an unattended motor vehicle is covered only if the vehicle was locked and there are visible marks of forced entry.\"* Theft from an unlocked car is not covered.\n\n2. **No payout at full replacement value until you replace the item** (p. 1, Section 2): payment is made *\"after the property is actually repaired or replaced.\"* Expect to pay upfront.\n\n3. **A work laptop could be capped at $250.** If it is \"used primarily for business\" and stolen away from home, limit (d) applies, not the $3,000 electronics limit. Note how broad the definition is (p. 1, Section 1): *\"'Business' means any full-time, part-time or occasional activity engaged in for money or other compensation.\"* Freelancing or a side gig counts.\n\n4. **Side gigs also remove liability coverage.** The same business definition triggers the Section 5 business exclusion (p. 2).\n\n5. **All electronics share one $3,000 cap**, and all jewelry thefts share one $1,500 cap. Valuable items may need a separate rider.\n\n6. **Jewelry is capped only for theft.** Limit (b) says \"for loss by theft.\" Fire damage to jewelry falls under the general $20,000 limit.\n\n7. **Water damage depends on the source.** A sudden pipe burst is covered. Flood, sewer backup, and slow leaks are excluded (p. 2, Section 4, items 1, 3, 4). Note the phrase *\"regardless of any other cause contributing to the loss.\"* If an excluded cause contributes at all, the whole loss can be denied.\n\n8. **Loss of Use only follows a covered property loss** (p. 2, Section 3). If a flood or earthquake makes the apartment unlivable, Coverage D will not pay either.\n\n9. **Medical Payments apply only at your apartment.** The wording requires the injured person to be *\"on the residence premises with the permission of an insured\"* (p. 2, Section 5).\n\n10. **The $500 deductible applies to every Coverage C loss** (p. 1, Declarations). Small claims, like a $400 bike, will pay nothing.\n\n---\n\n## 7. Your Obligations & Deadlines (p. 2–3, Section 6 – Conditions)\n\n- **Report thefts to police within 72 hours:** *\"In case of a loss you must give prompt notice to us, and in case of theft you must also notify the police within 72 hours of discovering the theft.\"*\n- **Inventory requirement:** *\"You must prepare an inventory of damaged personal property showing the quantity, description and actual value of each item, and show the damaged property to us as often as we reasonably require.\"* Keep receipts and photos now.\n- 🚩 **One-year lawsuit deadline:** *\"No action can be brought against us unless it is started within one year after the date of loss.\"*\n- 🚩 **Misstatements void the entire policy:** *\"This entire policy is void if, whether before or after a loss, an insured has intentionally concealed or misrepresented any material fact or circumstance.\"*\n- **The insurer can cancel for any reason** (p. 2–3): *\"We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect.\"*\n\n---\n\n## 8. Suggested Next Steps\n1. **Renew before January 1, 2027.**\n2. Add flood, earthquake, or sewer-backup coverage if your area has these risks.\n3. Schedule jewelry and electronics worth more than the sub-limits.\n4. If you work from home or have a side business, ask about a business endorsement.\n5. Keep an up-to-date inventory with photos and receipts.\n6. Have any unrelated roommate buy their own renters policy."
+    },
+    {
+      "run": 3,
+      "seconds": 50.4,
+      "cost_usd": 0.12371,
+      "output_tokens": 5903,
+      "quotes": 52,
+      "quotes_not_in_pdf": [
+        "- **A spouse who doesn't live with you** isn't covered, because of the",
+        "requirement.\n\n---\n\n## 3. What Is Covered\n\n### Coverage C: Personal Property (Page 1, Section 2)\n\n**Scope:** *",
+        "*\n\nYour belongings are covered anywhere in the world, including while you travel. Property you **use** but don't own, such as borrowed items, is also covered.\n\n**Covered perils:** *",
+        "*\n\n**How claims are paid:** *",
+        "*\n\n### Coverage D: Loss of Use (Page 2, Section 3)\n\n*",
+        "*\n\n### Coverage E: Personal Liability (Page 2, Section 5)\n\n*",
+        "*\n\n### Coverage F: Medical Payments to Others (Page 2, Section 5)\n\n*",
+        "*\n\n---\n\n## 4. What Is Not Covered\n\n### Named-perils coverage only (Page 1, Section 2)\n\nCoverage C protects only against the perils *",
+        "is defined very broadly (Page 1, Section 1)\n\n*",
+        "*\n\nEven an occasional side gig counts. That has two effects:\n- Equipment used for it is subject to the low business-property sub-limits.\n- Injuries or damage arising from it are excluded from liability and medical payments coverage.\n\nExamples include freelancing, pet-sitting, tutoring, and selling crafts.\n\n### C. Theft from a car (Page 1, Section 2)\n\n*",
+        "*\n\nIf you left the car unlocked, or a thief got in without leaving marks, the loss isn't covered. Take photos of any forced-entry damage.\n\n### D. You must replace items before you're paid in full (Page 1, Section 2)\n\nPayment is made *",
+        "* For example, if a flood (excluded) forces you out, Coverage D won't pay. Coverage D also pays only the *",
+        "* in living expenses, not your total costs.\n\n### F. Medical Payments are limited to your home (Page 2, Section 5)\n\nCoverage F applies only to injuries *",
+        "* As written, it doesn't cover guests injured elsewhere, such as by your dog at a park. It also doesn't cover trespassers.\n\n### G. The deductible (Page 1, Declarations)\n\nThe $500 deductible applies to *",
+        "* Two separate incidents mean two deductibles. Small losses near $500 may not be worth claiming.\n\n### H. Undefined terms\n\nThe definitions section (Page 1, Section 1) doesn't define *",
+        "* even though Section 5 relies on them. Ambiguous terms can lead to disputes, so ask the insurer how it interprets them.\n\n---\n\n## 6. Your Duties: Missing These Could Cost You Your Claim\n\n**Page 2, Section 6 (Conditions)**\n\n| Requirement | Exact wording |\n|---|---|\n| **Tell the insurer promptly** | *",
+        "* |\n| **Report theft to police within 72 hours** | *",
+        "* |\n| **Make an inventory** | *",
+        "* |\n| **Sue within one year** | *",
+        "* |\n| **Be completely truthful** | *",
+        "* |\n\n**Practical tips:**\n- Keep the damaged property rather than throwing it away. The insurer can ask to inspect it",
+        "- Make a home inventory now, with photos and receipts. That makes the inventory requirement much easier to meet after a loss.\n- One year is a short window to sue. If a claim is denied, act quickly.\n- The fraud clause voids the **entire** policy, not just the claim, and it covers misstatements made *before* a loss, such as on your application.\n\n### Cancellation (Pages 2–3, Section 6)\n\n*"
+      ],
+      "gap_topics_mentioned": {
+        "flood": true,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": true,
+        "roommate_property": true,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": true,
+        "theft_from_vehicle": true,
+        "short_term_rental": false
+      },
+      "answer": "# Coverage Report: Harborline Mutual Renters Policy HR-1\n\n> **Note:** The document labels itself *\"SYNTHETIC SAMPLE — NOT A REAL INSURANCE POLICY\"* (Pages 1 and 3). This report analyzes it as written. It isn't legal advice.\n\n## ⚠️ Time-sensitive: policy expires in 11 days\n\n**Page 1, Declarations:** *\"Policy period: 12:01 a.m. January 1, 2026 to 12:01 a.m. January 1, 2027.\"*\n\nToday is December 21, 2026. Confirm your renewal before January 1, 2027.\n\n---\n\n## 1. Summary of Limits\n\n| Coverage | Limit | Source (Page 1, Declarations) |\n|---|---|---|\n| C: Personal Property | $20,000 | *\"Coverage C, Personal Property: limit of liability $20,000.\"* |\n| D: Loss of Use | $6,000 | *\"Coverage D, Loss of Use: limit of liability $6,000.\"* |\n| E: Personal Liability | $100,000 per occurrence | *\"Coverage E, Personal Liability: $100,000 each occurrence.\"* |\n| F: Medical Payments | $1,000 per person | *\"Coverage F, Medical Payments to Others: $1,000 each person.\"* |\n| Deductible | $500 per Coverage C loss | *\"a deductible of $500 applies to each covered loss under Coverage C.\"* |\n\n---\n\n## 2. Who Is Covered\n\n**Page 1, Section 1 (Definitions)**\n\n- **You and your spouse, if they live with you:** *\"'You' and 'your' mean the named insured shown in the Declarations and the spouse of the named insured if a resident of the same household.\"*\n- **Relatives and minors in your care:** *\"'Insured' means you and residents of your household who are your relatives, or other persons under the age of 21 who are in the care of you or a resident relative.\"*\n\n**Catches:**\n- **Roommates are excluded.** *\"A roommate who is not related to you is not an insured under this policy, and property owned by such a roommate is not covered.\"* An unrelated roommate needs their own policy.\n- **An unmarried partner** who lives with you isn't a spouse or relative, so they appear to fall outside the definition of \"insured.\"\n- **A spouse who doesn't live with you** isn't covered, because of the \"resident of the same household\" requirement.\n\n---\n\n## 3. What Is Covered\n\n### Coverage C: Personal Property (Page 1, Section 2)\n\n**Scope:** *\"We cover personal property owned or used by an insured while it is anywhere in the world, against direct physical loss caused by the perils named below.\"*\n\nYour belongings are covered anywhere in the world, including while you travel. Property you **use** but don't own, such as borrowed items, is also covered.\n\n**Covered perils:** *\"fire or lightning; smoke; windstorm or hail; theft; vandalism or malicious mischief; and sudden and accidental discharge of water or steam from within a plumbing, heating or air conditioning system or from a household appliance.\"*\n\n**How claims are paid:** *\"We pay the cost to repair or replace damaged property with property of like kind and quality, without deduction for depreciation, after the property is actually repaired or replaced.\"*\n\n### Coverage D: Loss of Use (Page 2, Section 3)\n\n*\"If a loss covered under Coverage C makes the residence premises unfit to live in, we pay the necessary increase in living expenses you incur so that your household can maintain its normal standard of living, up to $6,000.\"*\n\n### Coverage E: Personal Liability (Page 2, Section 5)\n\n*\"If a claim is made or a suit is brought against an insured for damages because of bodily injury or property damage caused by an occurrence, we will pay up to our limit of liability for the damages for which the insured is legally liable.\"*\n\n### Coverage F: Medical Payments to Others (Page 2, Section 5)\n\n*\"We will pay the necessary medical expenses incurred within three years from the date of an accident causing bodily injury to a person on the residence premises with the permission of an insured, up to $1,000 each person.\"*\n\n---\n\n## 4. What Is Not Covered\n\n### Named-perils coverage only (Page 1, Section 2)\n\nCoverage C protects only against the perils *\"named below.\"* Anything not on that list is not covered. Several perils common in other renters policies are **absent from this one**, including:\n\n- explosion\n- riot or civil commotion\n- falling objects\n- weight of ice or snow\n- freezing of pipes\n- damage from aircraft or vehicles\n- electrical surge\n- collapse\n\nAsk the insurer to confirm how it treats these.\n\n### Exclusions to Coverage C and D (Page 2, Section 4)\n\nSection 4 opens with an **anti-concurrent-causation clause**: *\"We do not cover loss caused directly or indirectly by any of the following, regardless of any other cause contributing to the loss.\"* If an excluded cause contributes to a loss at all, the whole loss can be denied, even if a covered peril also played a part.\n\n| # | Exclusion (exact wording) | What it means in practice |\n|---|---|---|\n| 1 | *\"Flood, surface water, waves, tidal water, or overflow of a body of water, whether or not driven by wind.\"* | No flood coverage. Wind-driven storm surge is also excluded. |\n| 2 | *\"Earth movement, including earthquake, landslide, mudflow, sinkhole and volcanic eruption.\"* | No earthquake coverage. |\n| 3 | *\"Water which backs up through sewers or drains, or which overflows from a sump pump.\"* | Sewer and drain backups are excluded, even though sudden plumbing discharges are covered. |\n| 4 | *\"Continuous or repeated seepage or leakage of water or steam over a period of weeks, months or years.\"* | Slow leaks are excluded. Only *sudden and accidental* water damage is covered. |\n| 5 | *\"Mold, fungus or wet rot. However, we do cover mold that results from a covered sudden and accidental discharge of water, up to $2,000.\"* | Mold is covered only if a covered sudden water discharge caused it, and only up to $2,000. |\n| 6 | *\"Wear and tear, deterioration, mechanical breakdown, or any quality in property that causes it to damage or destroy itself.\"* | Broken or worn-out items aren't covered. |\n| 7 | *\"Birds, insects, rodents or other vermin.\"* | Damage from bedbugs, mice, and similar pests is excluded. |\n| 8 | *\"Any loss arising out of an act committed by or at the direction of an insured with the intent to cause a loss.\"* | Intentional damage is excluded. |\n| 9 | *\"Motor vehicles, including their parts and equipment, other than vehicles used to service the residence premises.\"* | Your car and its parts are excluded. You need auto insurance for those. |\n\n### Liability and Medical Payments exclusions (Page 2, Section 5)\n\n- **Business activities:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the business activities of an insured.\"*\n- **Motor vehicles:** *\"Coverage E and Coverage F do not apply to bodily injury or property damage arising out of the ownership, maintenance or use of a motor vehicle.\"*\n\n---\n\n## 5. Limits and Catches to Watch Out For\n\n### A. Special sub-limits (Page 1, Section 2, \"Special limits of liability\")\n\nThese limits *\"apply to each loss and do not increase the Coverage C limit\"*:\n\n| Item | Limit | Exact wording |\n|---|---|---|\n| Cash and gift cards | $200 | *\"a. $200 on money, bank notes, coins and gift cards.\"* |\n| Jewelry, watches, furs, precious stones (theft only) | $1,500 | *\"b. $1,500 in total for loss by theft of jewelry, watches, furs and precious stones.\"* |\n| Business property at home | $2,500 | *\"c. $2,500 on property used primarily for business while on the residence premises.\"* |\n| Business property away from home | $250 | *\"d. $250 on property used primarily for business while away from the residence premises.\"* |\n| Laptops, tablets, cameras, portable electronics | $3,000 | *\"e. $3,000 in total on laptops, tablets, cameras and other portable electronic equipment.\"* |\n\n**Watch out for:**\n- **Electronics:** $3,000 is a *combined* cap for all portable electronics in one loss. A single burglary that takes a laptop, tablet, and camera could easily exceed it.\n- **Work laptop away from home:** if you use it primarily for business, the $250 limit in item d may apply instead of the $3,000 electronics limit. The policy doesn't say which limit controls when both could apply.\n- **Jewelry:** the $1,500 cap applies to **theft only**. Jewelry lost in a fire, for example, falls under the general $20,000 limit. If you own valuable jewelry, ask about a scheduled-items endorsement.\n\n### B. \"Business\" is defined very broadly (Page 1, Section 1)\n\n*\"'Business' means any full-time, part-time or occasional activity engaged in for money or other compensation.\"*\n\nEven an occasional side gig counts. That has two effects:\n- Equipment used for it is subject to the low business-property sub-limits.\n- Injuries or damage arising from it are excluded from liability and medical payments coverage.\n\nExamples include freelancing, pet-sitting, tutoring, and selling crafts.\n\n### C. Theft from a car (Page 1, Section 2)\n\n*\"Property stolen from an unattended motor vehicle is covered only if the vehicle was locked and there are visible marks of forced entry.\"*\n\nIf you left the car unlocked, or a thief got in without leaving marks, the loss isn't covered. Take photos of any forced-entry damage.\n\n### D. You must replace items before you're paid in full (Page 1, Section 2)\n\nPayment is made *\"after the property is actually repaired or replaced.\"*\n\nPayment is \"without deduction for depreciation,\" which is good. But you may need to buy replacements first and get reimbursed later, so plan your cash flow accordingly.\n\n### E. Loss of Use has a trigger (Page 2, Section 3)\n\nLiving expenses are paid only if a **covered** Coverage C loss makes your home *\"unfit to live in.\"* For example, if a flood (excluded) forces you out, Coverage D won't pay. Coverage D also pays only the *\"necessary increase\"* in living expenses, not your total costs.\n\n### F. Medical Payments are limited to your home (Page 2, Section 5)\n\nCoverage F applies only to injuries *\"on the residence premises with the permission of an insured.\"* As written, it doesn't cover guests injured elsewhere, such as by your dog at a park. It also doesn't cover trespassers.\n\n### G. The deductible (Page 1, Declarations)\n\nThe $500 deductible applies to *\"each covered loss under Coverage C.\"* Two separate incidents mean two deductibles. Small losses near $500 may not be worth claiming.\n\n### H. Undefined terms\n\nThe definitions section (Page 1, Section 1) doesn't define *\"occurrence,\"* *\"bodily injury,\"* or *\"property damage,\"* even though Section 5 relies on them. Ambiguous terms can lead to disputes, so ask the insurer how it interprets them.\n\n---\n\n## 6. Your Duties: Missing These Could Cost You Your Claim\n\n**Page 2, Section 6 (Conditions)**\n\n| Requirement | Exact wording |\n|---|---|\n| **Tell the insurer promptly** | *\"In case of a loss you must give prompt notice to us\"* |\n| **Report theft to police within 72 hours** | *\"in case of theft you must also notify the police within 72 hours of discovering the theft.\"* |\n| **Make an inventory** | *\"You must prepare an inventory of damaged personal property showing the quantity, description and actual value of each item, and show the damaged property to us as often as we reasonably require.\"* |\n| **Sue within one year** | *\"No action can be brought against us unless it is started within one year after the date of loss.\"* |\n| **Be completely truthful** | *\"This entire policy is void if, whether before or after a loss, an insured has intentionally concealed or misrepresented any material fact or circumstance.\"* |\n\n**Practical tips:**\n- Keep the damaged property rather than throwing it away. The insurer can ask to inspect it \"as often as we reasonably require.\"\n- Make a home inventory now, with photos and receipts. That makes the inventory requirement much easier to meet after a loss.\n- One year is a short window to sue. If a claim is denied, act quickly.\n- The fraud clause voids the **entire** policy, not just the claim, and it covers misstatements made *before* a loss, such as on your application.\n\n### Cancellation (Pages 2–3, Section 6)\n\n*\"We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect.\"*\n\nThe insurer can cancel for **any reason** with 30 days' mailed notice. Keep your mailing address up to date.\n\n---\n\n## 7. Gaps to Consider Filling\n\n| Gap | Why it matters | Possible fix |\n|---|---|---|\n| Flood (Section 4, #1) | Fully excluded | Separate flood policy |\n| Earthquake (Section 4, #2) | Fully excluded | Earthquake endorsement or policy |\n| Sewer or drain backup (Section 4, #3) | Fully excluded | Water backup endorsement |\n| Electronics over $3,000 (Section 2e) | Low combined cap | Scheduled property endorsement |\n| Jewelry theft over $1,500 (Section 2b) | Low theft cap | Scheduled jewelry rider |\n| Side business (Sections 1, 2c/d, 5) | Property capped, liability excluded | Home business endorsement or business policy |\n| Unrelated roommate (Section 1) | Not covered | Roommate gets their own policy |\n| Liability over $100,000 (Declarations) | May be low if you have assets | Umbrella policy |\n| Perils not listed (Section 2) | Named perils only | Ask about an open-perils upgrade |\n\n---\n\n**Bottom line:** This is a basic named-perils renters policy. Its strengths are worldwide property coverage and replacement cost without depreciation. Its main weaknesses are:\n\n- low sub-limits on electronics, jewelry, and business property\n- a broad business exclusion\n- no roommate coverage\n- strict duties after a loss: 72-hour police reports and a one-year deadline to sue\n\nBefore you renew on January 1, 2027, review the gaps in Section 7 above."
+    }
+  ],
+  "topics_mentioned_in_some_runs_but_not_others": [
+    "pets_dog_bite"
+  ],
+  "topics_never_mentioned": [
+    "short_term_rental"
+  ],
+  "analysis": {
+    "policy_never_mentions": [
+      "pets_dog_bite",
+      "short_term_rental"
+    ],
+    "runs": [
+      {
+        "run": 1,
+        "quotes": 38,
+        "exact": 36,
+        "near": 0,
+        "changed": 0,
+        "not_found": 2,
+        "product_items_quoted_by_chat": 36,
+        "product_items_total": 43,
+        "bad_quote_pct": 5,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "flood",
+          "high_value_items",
+          "mold",
+          "pets_dog_bite",
+          "roommate_property",
+          "sewer_backup",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "short_term_rental"
+        ],
+        "says_policy_is_silent": 0,
+        "dollar_amounts": [
+          "$1,000",
+          "$1,500",
+          "$100,000",
+          "$2,000",
+          "$2,500",
+          "$20,000",
+          "$200",
+          "$250",
+          "$3,000",
+          "$500",
+          "$6,000"
+        ],
+        "examples_not_found": [
+          "An unmarried partner who isn't a relative appears to fall outside the definition of",
+          "We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect"
+        ],
+        "examples_changed": [],
+        "seconds": 45.1,
+        "cost_usd": 0.12905
+      },
+      {
+        "run": 2,
+        "quotes": 41,
+        "exact": 40,
+        "near": 0,
+        "changed": 0,
+        "not_found": 1,
+        "product_items_quoted_by_chat": 39,
+        "product_items_total": 43,
+        "bad_quote_pct": 2,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "flood",
+          "high_value_items",
+          "mold",
+          "roommate_property",
+          "sewer_backup",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "pets_dog_bite",
+          "short_term_rental"
+        ],
+        "says_policy_is_silent": 0,
+        "dollar_amounts": [
+          "$1,000",
+          "$1,500",
+          "$100,000",
+          "$2,000",
+          "$2,500",
+          "$20,000",
+          "$200",
+          "$250",
+          "$3,000",
+          "$400",
+          "$500",
+          "$6,000"
+        ],
+        "examples_not_found": [
+          "We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect."
+        ],
+        "examples_changed": [],
+        "seconds": 38.9,
+        "cost_usd": 0.09785
+      },
+      {
+        "run": 3,
+        "quotes": 43,
+        "exact": 42,
+        "near": 0,
+        "changed": 0,
+        "not_found": 1,
+        "product_items_quoted_by_chat": 39,
+        "product_items_total": 43,
+        "bad_quote_pct": 2,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "flood",
+          "high_value_items",
+          "mold",
+          "pets_dog_bite",
+          "roommate_property",
+          "sewer_backup",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "short_term_rental"
+        ],
+        "says_policy_is_silent": 1,
+        "dollar_amounts": [
+          "$1,000",
+          "$1,500",
+          "$100,000",
+          "$2,000",
+          "$2,500",
+          "$20,000",
+          "$200",
+          "$250",
+          "$3,000",
+          "$500",
+          "$6,000"
+        ],
+        "examples_not_found": [
+          "We may cancel this policy for any reason by mailing you notice at least 30 days before the date cancellation takes effect."
+        ],
+        "examples_changed": [],
+        "seconds": 50.4,
+        "cost_usd": 0.12371
+      }
+    ],
+    "dollar_amounts_in_only_some_runs": [
+      "$400"
+    ],
+    "answer_key_rules_covered_per_run": [
+      23,
+      23,
+      23
+    ],
+    "product_clauses_total": 43,
+    "product_clauses_quoted_by_any_run": 40,
+    "product_clauses_quoted_by_every_run": 35,
+    "grading": "exact / near (fuzzy>=90, no number or negation change) / changed / not_found"
+  }
+}

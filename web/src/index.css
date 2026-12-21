@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-dark {
+    @apply rounded-lg bg-slate-900 text-white px-4 py-2 text-sm hover:bg-slate-800;
+  }
+}

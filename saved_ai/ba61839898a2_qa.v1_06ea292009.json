@@ -1,0 +1,30 @@
+{
+  "key": "ba61839898a2_qa.v1_06ea292009",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:ceaebd8ea37260c8|items:0c89a2e23363dfba",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 683,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37134,
+    "cost_usd": 0.3147,
+    "latency_ms": 8017
+  },
+  "output": {
+    "verdict": "not_covered",
+    "explanation": "Your policy does not cover belongings of roommates, boarders or tenants who aren't related to you. An unrelated roommate isn't an insured person, so their stolen bike isn't covered, and they would need their own renters policy. If your roommate is a relative who lives with you, they count as insured and the theft would be covered. Your deductible would apply and the theft must be reported to the police promptly.",
+    "cited_item_ids": [
+      "i44",
+      "i02",
+      "i63",
+      "i64",
+      "i110"
+    ],
+    "ask_agent": null
+  }
+}

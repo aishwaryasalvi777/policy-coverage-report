@@ -1,0 +1,33 @@
+{
+  "key": "f6c4c2684e47_qa.v1_d7db6faa21",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:6f1604470f9f0851|items:c1d36d50e170c4b2",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 525,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 7614,
+    "cost_usd": 0.07244,
+    "latency_ms": 10512
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on where the water came from. If rain or storm water flowed in from outside (flood or surface water), or backed up through a drain, sewer or sump pump, your policy doesn't cover the damage to your belongings or your extra living costs. If the storm caused a sudden, accidental leak from a pipe, your heating or air conditioning, or an appliance, damage to your belongings is covered. You pay the first $500, and the most it pays is $20,000. If mold grows from a covered sudden leak, it pays up to $2,000 for that, but slow leaks that build up over weeks or longer aren't covered.",
+    "cited_item_ids": [
+      "i24",
+      "i26",
+      "i13",
+      "i27",
+      "i04",
+      "i01",
+      "i28",
+      "i29"
+    ],
+    "ask_agent": "The water came into my basement during a storm. Was it surface water or flooding, a drain or sump pump backup, or a sudden leak from a pipe or appliance? And would any part of my claim be covered?"
+  }
+}

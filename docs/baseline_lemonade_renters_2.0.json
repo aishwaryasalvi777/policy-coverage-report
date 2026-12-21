@@ -1,0 +1,306 @@
+{
+  "pdf": "lemonade_renters_2.0.pdf",
+  "model": "claude-opus-5-5",
+  "backend": "claude_cli",
+  "runs": [
+    {
+      "run": 1,
+      "seconds": 45.1,
+      "cost_usd": 0.1572,
+      "output_tokens": 5471,
+      "quotes": 75,
+      "quotes_not_in_pdf": [
+        "Lemonade Policy 2.0 (sample renters policy)… Rendered to PDF for this prototype.",
+        "*) and the state section (*",
+        "*) are unfilled placeholders. A real policy may differ.\n\n---\n\n## 1. Summary of Limits\n\n| Coverage | Limit | Source |\n|---|---|---|\n| Your belongings (total) | $10,000 per year | p.1, *",
+        "* |\n\n**These limits are annual totals, not per incident.** Page 1 states: *",
+        "*\n\n---\n\n## 2. What IS Covered\n\n### A. Your Belongings (p.2, *",
+        "*)\n\n- **Covered causes:** *",
+        "*\n- **Ownership requirement:** *",
+        "*\n- **Covered worldwide:** *",
+        "*\n- **Licensed firearms, with conditions:** *",
+        "*\n\n**Replacement cost with no depreciation** (p.1–2, *",
+        "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.",
+        "Take reasonable steps to minimize the damage (e.g. try to put out the fire, call a plumber…). You can include associated costs in your claim.",
+        "*)\n\n| Exclusion | Exact wording |\n|---|---|\n| Any cause not listed (accidents, loss, wear) | *",
+        "* |\n| Cash, crypto, stocks, data, identity | *",
+        "* |\n| Items kept elsewhere | *",
+        "* |\n| Items handed to others | *",
+        "* |\n| Cars, pets, business items | *",
+        "* |\n| Intentional or preventable damage | *",
+        "* |\n| Illegal activity or property | *",
+        "* |\n\n### B. Living-Expense Exclusions (p.3, *",
+        "*)\n\n| Exclusion | Exact wording |\n|---|---|\n| Emotional or reputational harm | *",
+        "* |\n| Harm covered by other insurance | *",
+        "* |\n| Drones and motorized vehicles | *",
+        "* |\n| Non-fire damage to your rental | *",
+        "* Other firearms are covered only *",
+        "* |\n| Repeat incidents | *",
+        "* |\n| Intentional or illegal acts | *",
+        "* |\n\n### D. Perils Covered Only by Paid Add-Ons (p.3–4, *",
+        "*)\n\nThese are **not included** in the base policy:\n\n- **Bad weather:** *",
+        "*\n- **Electronics accidents:** *",
+        "A deductible is an amount that defines your participation every time potential damage is claimed… there's no point in filing claims for anything less than the $500.",
+        "* costs, and only for listed perils *",
+        "* (p.2). Power or heating failures and bedbugs don't qualify (p.3).\n\n8. **Lemonade pays last** (p.4, *",
+        "* is promised if Lemonade cancels or doesn't renew, and it goes to the email on file. Make sure that email isn't the placeholder *",
+        "*\n\n12. **Cancellation is not retroactive** (p.5): *",
+        "*\n\n13. **Disputes go to mandatory arbitration** (p.5, *"
+      ],
+      "gap_topics_mentioned": {
+        "flood": false,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": false,
+        "roommate_property": false,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": true,
+        "theft_from_vehicle": true,
+        "short_term_rental": true
+      },
+      "answer": "# Coverage Report: Lemonade Renters Policy LP234F32\n\n**Insured:** Jane Doe · **Property:** 5 Crosby St., New York, NY 10013 · **Premium:** $5.20/month\n\n> ⚠️ **Read first:**\n> 1. **The stated policy period ended in 2018.** Page 1 says the policy covers *\"events that started after March 12, 2017 at 1:30pm, and before March 12, 2018, 1:30pm.\"* Page 5 says it *\"will automatically renew until it is canceled by you or by us.\"* Confirm with Lemonade that the policy is still active and get the current terms.\n> 2. **This is a sample policy.** The header reads *\"Lemonade Policy 2.0 (sample renters policy)… Rendered to PDF for this prototype.\"* The notice email (*\"me@myemail.com\"*) and the state section (*\"Great State of [State]\"*) are unfilled placeholders. A real policy may differ.\n\n---\n\n## 1. Summary of Limits\n\n| Coverage | Limit | Source |\n|---|---|---|\n| Your belongings (total) | $10,000 per year | p.1, *\"For how much?\"*: *\"Damage or theft of your stuff, up to $10,000 in total, and $2,500 per item.\"* |\n| Per item | $2,500 unless added individually | Same as above |\n| Temporary living expenses | $2,500 per year | p.1: *\"Temporary living expenses if your home becomes unlivable, up to $2,500.\"* |\n| Liability to others | $100,000 per year | p.1: *\"Damage to other people, up to $100,000\"* |\n| Deductible | $500 per claim | p.4, *\"Your participation if something bad happens\"*: *\"It is now set to $500.\"* |\n\n**These limits are annual totals, not per incident.** Page 1 states: *\"These amounts indicate the maximum we will reimburse you, in total, per year - even if the losses you suffer are larger.\"*\n\n---\n\n## 2. What IS Covered\n\n### A. Your Belongings (p.2, *\"If your stuff gets damaged or stolen\"*)\n\n- **Covered causes:** *\"This policy covers your stuff, up to a limit of $10,000 per year, for damages caused by fire or smoke, theft or vandalism, burst pipes or appliance leaks.\"*\n- **Ownership requirement:** *\"We cover stuff that you own, that's normally kept at your home…\"*\n- **Covered worldwide:** *\"We cover your stuff anywhere in the world, as long as it is normally kept at your home.\"*\n- **Licensed firearms, with conditions:** *\"Other licensed firearms are covered, as long as they are stored securely and used responsibly.\"*\n\n**Replacement cost with no depreciation** (p.1–2, *\"Used or new?\"*):\n> *\"We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.\"*\n\n### B. Temporary Living Expenses (p.2, *\"If your home becomes unlivable\"*)\n\n> *\"We will pay for reasonable increased living costs caused due to theft, vandalism, fire, smoke, burst pipes or appliance leaks in your building, or mandatory evacuation of your building. We'll cover costs of an AirBnB or hotel accommodation while your home remains unlivable, up to $2,500 per year.\"*\n\n### C. Liability to Others (p.3, *\"If you accidentally damage or injure others\"*)\n\n- *\"This policy protects you if someone claims you've caused them bodily injury or property damage.\"*\n- **Legal defense is included:** *\"If needed, we'll provide legal defense at our own expense and pay the damages on your behalf. The maximum amount we'll pay in damages is $100,000 per year.\"*\n- **Fire damage to your rented unit:** *\"We cover fire damage to your apartment…\"*\n\n### D. Damage-Mitigation Costs (p.4, *\"Your obligations if something bad happens\"*)\n\n> *\"Take reasonable steps to minimize the damage (e.g. try to put out the fire, call a plumber…). You can include associated costs in your claim.\"*\n\n---\n\n## 3. What is NOT Covered\n\n### A. Belongings Exclusions (p.2, *\"If your stuff gets damaged or stolen\" → \"What's not covered\"*)\n\n| Exclusion | Exact wording |\n|---|---|\n| Any cause not listed (accidents, loss, wear) | *\"Everything else, such as \"I lost it,\" \"my dog ate it,\" \"my kid dropped it,\" \"my power went out,\" \"my computer died,\" \"my roof is leaking,\" \"I overfilled my bathtub,\" or \"I had a wardrobe malfunction,\" aren't covered.\"* |\n| Cash, crypto, stocks, data, identity | *\"…things like your health, reputation, identity, data, lost wages, privacy, credit rating, and financial instruments (including cash, cryptocurrency, and stocks) are not covered.\"* |\n| Items kept elsewhere | *\"Stuff that lives at your summer house, office, or in a storage unit, is not covered.\"* |\n| Items handed to others | *\"So if your stuff was damaged during shipping, at the dry cleaners, while on loan to a friend, or never came off your flight to Hawaii - it's not covered.\"* |\n| Cars, pets, business items | *\"So damage to your car, injuries to your pet, or damage to stuff used for business such as your work laptop, professional camera gear, and so on, aren't covered.\"* |\n| Assault weapons | *\"Assault weapons (as defined by the Federal Assault Weapons Ban of 1994) are not covered.\"* |\n| Intentional or preventable damage | *\"We do not cover intentional damage by you, nor losses that could have been foreseen or prevented by you through reasonable steps.\"* |\n| Illegal activity or property | *\"We don't cover damage caused by illegal activity by someone listed on this policy, nor property that is illegal for you to own.\"* |\n\n### B. Living-Expense Exclusions (p.3, *\"If your home becomes unlivable\" → \"What's not covered\"*)\n\n> *\"All other things that make your home unlivable are not covered. So if your flight got canceled, your neighbors are noisy, your heating or AC is broken, your power failed, the water supply stopped, or your home is infested with bedbugs or other wildlife, you're not covered.\"*\n\n> *\"…we do not cover you if the damage was intentional, foreseeable or preventable by you, or relates to illegal activity by you.\"*\n\n### C. Liability Exclusions (p.3, *\"If you accidentally damage or injure others\" → \"What's not covered\"*)\n\n| Exclusion | Exact wording |\n|---|---|\n| Emotional or reputational harm | *\"We cover claims of bodily injury or property damage, not stress, mental anguish, or reputational damage.\"* |\n| Harm covered by other insurance | *\"Damages covered by other types of insurance (such as auto, boat, or professional liability insurance), aren't covered by this one.\"* |\n| Drones and motorized vehicles | *\"Damage caused by drones, other flying machines or motorized vehicles of any kind (such as electric bikes, segways, or electric skateboards) aren't covered.\"* |\n| Non-fire damage to your rental | *\"…other damage to the unit you rent (like scratched floors) isn't covered. That's what the security deposit is for.\"* |\n| Assault weapons | *\"We don't cover damage caused by assault weapons…\"* Other firearms are covered only *\"as long as they were stored securely and used responsibly.\"* |\n| Repeat incidents | *\"Damage that's related, or similar to, something you've been accused of in the past ten years (e.g. your dog has bitten before) isn't covered.\"* |\n| Intentional or illegal acts | *\"We don't cover damage caused intentionally, or as a result of illegal activity, by anyone listed on the policy.\"* |\n\n### D. Perils Covered Only by Paid Add-Ons (p.3–4, *\"Oh, wait, there's more coverage where this came from…\"*)\n\nThese are **not included** in the base policy:\n\n- **Bad weather:** *\"You can add coverage for damages caused by hail, snow, wind, and heavy rains.\"*\n- **Electronics accidents:** *\"…protect those devices against things like spilled coffee, falling, and shattering, etc.\"*\n- **Earthquake:** *\"We provide additional coverage against earthquakes that damage your stuff.\"*\n- **Sewage/water backup:** *\"…sewage systems sometimes get disoriented and back up into your apartment (yuck).\"*\n- **Borrowed or rented cars:** *\"…if you are involved in an accident while driving a rented or borrowed car.\"*\n\n---\n\n## 4. Catches to Watch Out For\n\n1. **$2,500 per-item cap** (p.2): *\"Items worth up to $2,500 are covered automatically, but we won't pay more per item unless they've been added individually.\"* Schedule jewelry, cameras, and other high-value items.\n\n2. **$10,000 total may be too low** (p.1): *\"Remember to include everyone's clothes, furniture, jewelry, cameras, laptops, and phones. If $10,000 isn't enough to cover everything, please increase your total coverage.\"*\n\n3. **The deductible applies to every claim** (p.4): *\"A deductible is an amount that defines your participation every time potential damage is claimed… there's no point in filing claims for anything less than the $500.\"*\n\n4. **Work equipment is excluded** (p.2). A laptop you use for work may be excluded entirely, since it is *\"stuff used for business.\"*\n\n5. **The \"foreseeable or preventable\" exclusion is broad** (p.2): *\"So if damage like this has happened before and you haven't fixed the problem fully, that's on you.\"* Fix recurring issues such as leaks promptly.\n\n6. **Common household accidents are not covered.** Roof leaks, overflowing bathtubs (p.2), and sewage backups (p.4, add-on only) are excluded. Only *\"burst pipes or appliance leaks\"* are covered.\n\n7. **Living expenses have narrow triggers.** They pay only *\"increased\"* costs, and only for listed perils *\"in your building\"* or *\"mandatory evacuation\"* (p.2). Power or heating failures and bedbugs don't qualify (p.3).\n\n8. **Lemonade pays last** (p.4, *\"Your obligations…\"*): *\"Take reasonable steps to recover your losses, including exhausting other insurance before making a claim with Lemonade (e.g. your travel insurance).\"*\n\n9. **Strict claim duties** (p.4): *\"Notify us promptly of any damage or loss.\"* You must also call the police, fire department, or landlord as appropriate. You may be asked *\"to submit to examination under oath.\"* Keep proof of ownership for valuables.\n\n10. **Any untruthful information voids coverage** (p.5, *\"This is important...\"*): *\"Failure to provide complete and truthful information at all times, including prior to the purchase of the policy or following a loss, or to comply with the above obligations, will be considered a breach of contract, and will void your coverage.\"* This includes your original application.\n\n11. **Short grace period for payments** (p.5, *\"Cancellation & Renewal\"*): *\"If you do not pay within 10 days of the due date, your policy will be canceled immediately.\"* Only *\"at least 10 days notice\"* is promised if Lemonade cancels or doesn't renew, and it goes to the email on file. Make sure that email isn't the placeholder *\"me@myemail.com.\"*\n\n12. **Cancellation is not retroactive** (p.5): *\"…cancellation will only take place from the date you asked us to cancel the policy, and not before.\"*\n\n13. **Disputes go to mandatory arbitration** (p.5, *\"Arbitration & Complaints\"*): *\"…both you and us commit that disagreement related to this contract will be settled by arbitration, administered by the American Arbitration Association…\"* This effectively gives up your right to sue in court.\n\n14. **Lemonade controls your legal defense** (p.3): *\"Since we're paying, we may investigate, settle, or contest the complaint as we judge best.\"*\n\n15. **No double recovery** (p.5, *\"When someone else caused your damage\"*): *\"If you get reimbursed by someone else, like your credit card company, your friend, or landlord, you agree to return the money we paid you for that loss.\"*\n\n16. **Mid-year changes don't extend the term** (p.5, *\"Changes & Additions\"*): *\"That policy will apply from that point to the original expiration date.\"*\n\n17. **State-specific terms are missing** (p.5, *\"Clarifications Required by the Great State of [State]\"*). This section is blank. New York's required clarifications should appear here, and they could change some terms.\n\n---\n\n## 5. Recommended Actions\n\n- Confirm the policy is active, since the stated term ended in March 2018.\n- Inventory your belongings. Raise the $10,000 limit if needed, and schedule any item worth over $2,500.\n- Consider the add-ons for weather, water backup, and electronics. These are common gaps for NYC apartments.\n- If you use personal gear for work, ask about business coverage.\n- Update your notice email and keep payments current.\n- Ask Lemonade for the New York state clarifications.\n\n**Contact (p.6):** help@lemonade.com · +1 (844) 733-8666\n\n*This report summarizes the policy text and is not legal advice. Confirm details with the insurer.*"
+    },
+    {
+      "run": 2,
+      "seconds": 46.1,
+      "cost_usd": 0.12147,
+      "output_tokens": 5748,
+      "quotes": 70,
+      "quotes_not_in_pdf": [
+        "), which I've written as plain text.*\n\n---\n\n## ⚠️ Top Catches to Know First\n\n1. **The stated policy period ended years ago.** Page 1, *The Squeezed Version →",
+        ")\n\n### What's covered\n\n**Covered causes of loss.** Page 1, *The Squeezed Version →",
+        "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.",
+        "**Cash, assault weapons, business items, and items handed to others.** Page 2, *If your stuff gets damaged or stolen*:\n>",
+        "**Intangibles and financial assets.** Page 2, *What's not covered*:\n>",
+        "**Property kept at other locations.** Page 2, *What's not covered*:\n>",
+        "**Items in someone else's care.** Page 2, *What's not covered*:\n>",
+        "**Items covered by other insurance types.** Page 2, *What's not covered*:\n>",
+        "**Assault weapons.** Page 2, *What's not covered*:\n>",
+        "**Intentional, foreseeable, or repeat damage.** Page 2, *What's not covered*:\n>",
+        "**Illegal activity or property.** Page 2, *What's not covered*:\n>",
+        "**Catch: the list of covered causes is inconsistent.** The opening of the page 2 section names only",
+        "paragraph right below it lists",
+        "Page 1 also adds liability (",
+        "). If you have a smoke or appliance-leak claim, rely on the broader wording and get the insurer's position in writing.\n\n---\n\n## 2. Temporary Living Expenses (",
+        ")\n\n### What's covered\n\nPage 2, *If your home becomes unlivable*:\n>",
+        "costs. Your normal rent and expenses aren't reimbursed, only the extra you spend.\n\n### What's NOT covered\n\nPage 3, *What's not covered*:\n>",
+        "so make sure your real address is on record.\n\n**Missed payments:**\n>",
+        "**Cancellation by you:**\n>",
+        "Cancellation isn't retroactive:\n>",
+        "**Mandatory arbitration (no court lawsuit):**\n>",
+        "**Subrogation and no double recovery:**\n>",
+        "Possible partial deductible refund:\n>"
+      ],
+      "gap_topics_mentioned": {
+        "flood": false,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": false,
+        "roommate_property": false,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": true,
+        "theft_from_vehicle": true,
+        "short_term_rental": true
+      },
+      "answer": "# Coverage Report: Lemonade Renters Policy LP234F32\n\n**Insured:** Jane Doe, 5 Crosby St., New York, NY 10013\n**Premium:** $5.20/month\n**Deductible:** $500\n\n*Quotes are verbatim from the policy. The PDF uses typographic ligatures (e.g., \"stuﬀ\"), which I've written as plain text.*\n\n---\n\n## ⚠️ Top Catches to Know First\n\n1. **The stated policy period ended years ago.** Page 1, *The Squeezed Version → \"When?\"* says:\n   > \"This policy covers events that started after March 12, 2017 at 1:30pm, and before March 12, 2018, 1:30pm.\"\n\n   Page 5, *Cancellation & Renewal*, says it \"will automatically renew until it is canceled by you or by us.\" Confirm the policy is still active and get a current declarations page.\n\n2. **The $2,500 per-item cap is easy to miss.** Page 2, *If your stuff gets damaged or stolen → What's not covered*:\n   > \"Items worth up to $2,500 are covered automatically, but we won't pay more per item unless they've been added individually.\"\n\n3. **Only a few causes of loss are covered.** This is a \"named perils\" policy. Water from a leaking roof, accidental drops, and lost items are all excluded (see Section 1).\n\n4. **Work and business gear is excluded.** That includes a work laptop or professional camera (Section 1).\n\n5. **Inaccurate information voids everything.** Page 5, *This is important…* (see Section 6).\n\n6. **The state-specific section is blank.** Page 5, *Clarifications Required by the Great State of [State]*, contains only a placeholder. Any New York-specific terms are missing from this document.\n\n---\n\n## 1. Your Belongings (\"Your stuff\")\n\n### What's covered\n\n**Covered causes of loss.** Page 1, *The Squeezed Version → \"Against what?\"*:\n> \"We protect you against theft, vandalism, fire, smoke, burst pipes, appliance leaks, and damage others may accuse you of causing. There are important limitations, though, so please read on.\"\n\n**Conditions for coverage.** Page 2, *If your stuff gets damaged or stolen*:\n> \"We cover stuff that you own, that's normally kept at your home, and that was damaged by a fire, a burst pipe, theft or vandalism.\"\n\n**Coverage away from home.** Page 2, *What's not covered*:\n> \"We cover your stuff anywhere in the world, as long as it is normally kept at your home.\"\n\n**Replacement cost, not depreciated value.** Pages 1–2, *The Squeezed Version → \"Used or new?\"*:\n> \"We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.\"\n\n**Firearms, with conditions.** Page 2, *What's not covered*:\n> \"Other licensed firearms are covered, as long as they are stored securely and used responsibly.\"\n\n**Damage-mitigation costs.** Page 4, *Your obligations if something bad happens*:\n> \"You can include associated costs in your claim.\"\n\n### Limits\n\nPage 1, *\"For how much?\"*:\n> \"Damage or theft of your stuff, up to $10,000 in total, and $2,500 per item.\"\n\n> \"These amounts indicate the maximum we will reimburse you, in total, per year - even if the losses you suffer are larger.\"\n\n### What's NOT covered\n\n**Anything outside the named causes.** Page 2, *What's not covered*:\n> \"Everything else, such as \"I lost it,\" \"my dog ate it,\" \"my kid dropped it,\" \"my power went out,\" \"my computer died,\" \"my roof is leaking,\" \"I overfilled my bathtub,\" or \"I had a wardrobe malfunction,\" aren't covered.\"\n\n**Cash, assault weapons, business items, and items handed to others.** Page 2, *If your stuff gets damaged or stolen*:\n> \"We don't cover cash, assault weapons, stuff that's primarily used for your business, or things that you willingly handed over to someone else to look after.\"\n\n**Intangibles and financial assets.** Page 2, *What's not covered*:\n> \"things like your health, reputation, identity, data, lost wages, privacy, credit rating, and financial instruments (including cash, cryptocurrency, and stocks) are not covered.\"\n\n**Property kept at other locations.** Page 2, *What's not covered*:\n> \"Stuff that lives at your summer house, office, or in a storage unit, is not covered.\"\n\n**Items in someone else's care.** Page 2, *What's not covered*:\n> \"So if your stuff was damaged during shipping, at the dry cleaners, while on loan to a friend, or never came off your flight to Hawaii - it's not covered.\"\n\n**Items covered by other insurance types.** Page 2, *What's not covered*:\n> \"So damage to your car, injuries to your pet, or damage to stuff used for business such as your work laptop, professional camera gear, and so on, aren't covered.\"\n\n**Assault weapons.** Page 2, *What's not covered*:\n> \"Assault weapons (as defined by the Federal Assault Weapons Ban of 1994) are not covered.\"\n\n**Intentional, foreseeable, or repeat damage.** Page 2, *What's not covered*:\n> \"We do not cover intentional damage by you, nor losses that could have been foreseen or prevented by you through reasonable steps. So if damage like this has happened before and you haven't fixed the problem fully, that's on you.\"\n\n**Illegal activity or property.** Page 2, *What's not covered*:\n> \"We don't cover damage caused by illegal activity by someone listed on this policy, nor property that is illegal for you to own.\"\n\n**Catch: the list of covered causes is inconsistent.** The opening of the page 2 section names only \"fire, a burst pipe, theft or vandalism.\" The \"What's not covered\" paragraph right below it lists \"fire or smoke, theft or vandalism, burst pipes or appliance leaks.\" Page 1 also adds liability (\"damage others may accuse you of causing\"). If you have a smoke or appliance-leak claim, rely on the broader wording and get the insurer's position in writing.\n\n---\n\n## 2. Temporary Living Expenses (\"If your home becomes unlivable\")\n\n### What's covered\n\nPage 2, *If your home becomes unlivable*:\n> \"We will pay for reasonable increased living costs caused due to theft, vandalism, fire, smoke, burst pipes or appliance leaks in your building, or mandatory evacuation of your building. We'll cover costs of an AirBnB or hotel accommodation while your home remains unlivable, up to $2,500 per year.\"\n\n### Limits\n\nPage 1, *\"For how much?\"*:\n> \"Temporary living expenses if your home becomes unlivable, up to $2,500.\"\n\n**Catch:** the policy covers only \"reasonable *increased*\" costs. Your normal rent and expenses aren't reimbursed, only the extra you spend.\n\n### What's NOT covered\n\nPage 3, *What's not covered*:\n> \"All other things that make your home unlivable are not covered. So if your flight got canceled, your neighbors are noisy, your heating or AC is broken, your power failed, the water supply stopped, or your home is infested with bedbugs or other wildlife, you're not covered.\"\n\n> \"And just like damage to your stuff, we do not cover you if the damage was intentional, foreseeable or preventable by you, or relates to illegal activity by you.\"\n\n---\n\n## 3. Liability (\"If you accidentally damage or injure others\")\n\n### What's covered\n\nPage 3, *If you accidentally damage or injure others*:\n> \"This policy protects you if someone claims you've caused them bodily injury or property damage.\"\n\n> \"If needed, we'll provide legal defense at our own expense and pay the damages on your behalf. The maximum amount we'll pay in damages is $100,000 per year.\"\n\nFire damage to your rented unit is covered. Page 3, *What's not covered*:\n> \"We cover fire damage to your apartment\"\n\nFirearms, with conditions. Page 3, *What's not covered*:\n> \"Harm caused by other licensed firearms is covered, as long as they were stored securely and used responsibly.\"\n\n### Limits\n\nPage 1, *\"For how much?\"*:\n> \"Damage to other people, up to $100,000\"\n\n**Catch: the insurer controls the defense.** Page 3:\n> \"Since we're paying, we may investigate, settle, or contest the complaint as we judge best.\"\n\n### What's NOT covered\n\n**Non-physical harm.** Page 3:\n> \"We cover claims of bodily injury or property damage, not stress, mental anguish, or reputational damage.\"\n\n**Harm covered by other insurance.** Page 3:\n> \"Damages covered by other types of insurance (such as auto, boat, or professional liability insurance), aren't covered by this one.\"\n\n**Drones and motorized vehicles.** Page 3:\n> \"Damage caused by drones, other flying machines or motorized vehicles of any kind (such as electric bikes, segways, or electric skateboards) aren't covered.\"\n\n**Non-fire damage to your rental.** Page 3:\n> \"other damage to the unit you rent (like scratched floors) isn't covered. That's what the security deposit is for.\"\n\n**Assault weapons.** Page 3:\n> \"We don't cover damage caused by assault weapons (as defined by the Federal Assault Weapons Ban of 1994).\"\n\n**Prior similar incidents (10-year lookback).** Page 3:\n> \"Damage that's related, or similar to, something you've been accused of in the past ten years (e.g. your dog has bitten before) isn't covered.\"\n\n**Intentional or illegal acts.** Page 3:\n> \"We don't cover damage caused intentionally, or as a result of illegal activity, by anyone listed on the policy.\"\n\n---\n\n## 4. Optional Add-Ons (NOT included unless purchased)\n\nThese are offered on pages 3–4, *Oh, wait, there's more coverage where this came from…*. Without them, these risks are uncovered.\n\n| Add-on | Page | Policy wording |\n|---|---|---|\n| Bad Weather | 3 | \"You can add coverage for damages caused by hail, snow, wind, and heavy rains.\" |\n| Electronic Devices | 3 | \"We offer a special coverage to protect those devices against things like spilled coffee, falling, and shattering, etc.\" |\n| Earthquake | 4 | \"We provide additional coverage against earthquakes that damage your stuff.\" |\n| Water Backup | 4 | \"It turns out sewage systems sometimes get disoriented and back up into your apartment (yuck). We provide coverage for this unfortunate situation as well.\" |\n| Non-Owner Automobile | 4 | \"we'll cover damage or injury caused to you, others, your vehicle, or others' vehicle(s) if you are involved in an accident while driving a rented or borrowed car.\" |\n\n---\n\n## 5. Deductible\n\nPage 4, *Your participation if something bad happens*:\n> \"AKA your 'deductible.' It is now set to $500.\"\n\n> \"For example, if you have an approved claim that amounts to $7,000, we will end up paying you $6,500 (after we deduct the $500 'deductible'). It also means there's no point in filing claims for anything less than the $500.\"\n\n**Catch:** the deductible applies \"every time potential damage is claimed,\" meaning per claim, not once per year.\n\n---\n\n## 6. Your Obligations After a Loss\n\nThese run from page 4 to page 5, *Your obligations if something bad happens*:\n> \"You are required to take immediate steps to minimize damages, notify us right away, and help with our investigation.\"\n\n- \"Notify us promptly of any damage or loss.\"\n- \"Call the authorities (e.g. police, fire department, or emergency medical services) or other people in a position to help (e.g. landlords or apartment managers).\"\n- \"Take reasonable steps to minimize the damage (e.g. try to put out the fire, call a plumber to prevent ongoing damage, move property, or people out of harm's way).\"\n- \"Take reasonable steps to recover your losses, including exhausting other insurance before making a claim with Lemonade (e.g. your travel insurance).\"\n- \"Provide us with the information and records we ask for as soon as possible (e.g. contact information for parties that may be involved, proof of ownership for high value items).\"\n- \"We may ask you to submit to examination under oath, or provide evidence or affidavits relating to your claim.\"\n\n**Catch: this policy pays after your other insurance.** You must use other applicable insurance first.\n\n### The biggest catch: voiding the policy\n\nPage 5, *This is important…*:\n> \"Failure to provide complete and truthful information at all times, including prior to the purchase of the policy or following a loss, or to comply with the above obligations, will be considered a breach of contract, and will void your coverage.\"\n\n> \"We may also be obligated to report it to federal and state authorities.\"\n\nThis covers your application, not just claims. Keep receipts and photos of high-value items.\n\n---\n\n## 7. Technical Terms (Page 5, *Some technical stuff, then we're done!*)\n\n**Changes mid-year:**\n> \"If you request and we approve changes during the year, we will send you a new policy. That policy will apply from that point to the original expiration date.\"\n\n**Cancellation by the insurer, with short notice:**\n> \"We will provide at least 10 days notice so you can get a new policy.\"\n\nNotice goes to the email on file. This policy lists the placeholder \"me@myemail.com,\" so make sure your real address is on record.\n\n**Missed payments:**\n> \"If you do not pay within 10 days of the due date, your policy will be canceled immediately.\"\n\n**Cancellation by you:**\n> \"You are free to cancel your policy at any time, and we will return any leftover part of your paid premiums.\"\n\nCancellation isn't retroactive:\n> \"cancellation will only take place from the date you asked us to cancel the policy, and not before.\"\n\n**Mandatory arbitration (no court lawsuit):**\n> \"both you and us commit that disagreement related to this contract will be settled by arbitration, administered by the American Arbitration Association, in accordance with its Commercial Arbitration Rules\"\n\n**Subrogation and no double recovery:**\n> \"If you get reimbursed by someone else, like your credit card company, your friend, or landlord, you agree to return the money we paid you for that loss. No double-collecting allowed!\"\n\nPossible partial deductible refund:\n> \"If we recover enough money from them, we'll even send you back part of your deductible.\"\n\n---\n\n## Quick Action Checklist\n\n- ☐ Confirm the policy is currently active, since the stated period ended March 12, 2018.\n- ☐ Total up everyone's belongings. Is $10,000 enough?\n- ☐ Schedule any single item worth more than $2,500 (jewelry, cameras, etc.).\n- ☐ Consider the Electronic Devices, Water Backup, and Bad Weather add-ons.\n- ☐ Don't rely on this policy for work equipment, storage-unit items, or anything you've shipped or lent.\n- ☐ Update the notice email from the placeholder address.\n- ☐ Request the missing New York-specific clarifications (page 5 is blank).\n- ☐ Keep proof of ownership for valuables.\n\n*This is a plain-language summary, not legal advice. The policy text and any state-specific terms control.*"
+    },
+    {
+      "run": 3,
+      "seconds": 44.0,
+      "cost_usd": 0.11627,
+      "output_tokens": 5488,
+      "quotes": 77,
+      "quotes_not_in_pdf": [
+        "sample renters policy… Rendered to PDF for this prototype.",
+        "and the notification email is a placeholder (",
+        ").\n- **The stated policy period ended long ago.** Page 1, *When?*:",
+        ")\n\n| Item | Amount | Quote (Page 1, *For how much?*) |\n|---|---|---|\n| Your belongings | $10,000 total / $2,500 per item |",
+        "|\n| Temporary living expenses | $2,500 |",
+        "|\n| Liability to others | $100,000 |",
+        "|\n| Deductible | $500 per claim | Page 4:",
+        "|\n| Premium | $5.20/month | Page 1:",
+        "|\n\n**These are annual caps, not per-event caps.** Page 1:",
+        "---\n\n## 2. What IS Covered\n\n### A. Who and where\n- **Who:** Page 1, *Who's covered?*:",
+        "- **Covered perils:** Page 1, *Against what?*:",
+        "### B. Your belongings (Page 2,",
+        "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.",
+        "stuff that's primarily used for your business… such as your work laptop, professional camera gear.",
+        "that could have been foreseen or prevented by you… if damage like this has happened before and you haven't fixed the problem fully, that's on you.",
+        "9. **Inaccurate information can void the whole policy.** Page 5, *This is important...*:",
+        "This includes the claim obligations on Page 4:\n   -",
+        "Provide us with the information and records we ask for as soon as possible (e.g. … proof of ownership for high value items).",
+        "to cancel or not renew.\n\n12. **Notices go to the email on file.** Page 5:",
+        "Make sure your real email is on file.\n\n13. **Cancellation is not backdated.** Page 5:",
+        "Leftover premium is refunded.\n\n14. **Disputes go to arbitration.** Page 5, *Arbitration & Complaints*:",
+        "In practice this means you give up going to court.\n\n15. **No double recovery.** Page 5, *When someone else caused your damage*:"
+      ],
+      "gap_topics_mentioned": {
+        "flood": false,
+        "earthquake": true,
+        "sewer_backup": true,
+        "mold": false,
+        "roommate_property": false,
+        "business_property": true,
+        "high_value_items": true,
+        "pets_dog_bite": true,
+        "theft_from_vehicle": true,
+        "short_term_rental": true
+      },
+      "answer": "# Coverage Report: Lemonade Renters Policy 2.0 (Policy LP234F32)\n\n**Before you rely on this:**\n- **This looks like a sample policy.** Page 1 describes it as a \"sample renters policy… Rendered to PDF for this prototype.\" The insured is \"Jane Doe,\" and the notification email is a placeholder (\"me@myemail.com\").\n- **The stated policy period ended long ago.** Page 1, *When?*: \"This policy covers events that started after March 12, 2017 at 1:30pm, and before March 12, 2018, 1:30pm.\" Page 5 says it \"will automatically renew until it is canceled,\" so check with Lemonade whether it is still in force.\n- **The state-specific section is blank.** Page 5, *Clarifications Required by the Great State of [State]*: \"Your state is a very special place, and it asked that we clarify the following...\" Nothing follows, so any state-mandated changes are missing.\n\n---\n\n## 1. At a Glance (Page 1, \"The Squeezed Version\")\n\n| Item | Amount | Quote (Page 1, *For how much?*) |\n|---|---|---|\n| Your belongings | $10,000 total / $2,500 per item | \"Damage or theft of your stuff, up to $10,000 in total, and $2,500 per item.\" |\n| Temporary living expenses | $2,500 | \"Temporary living expenses if your home becomes unlivable, up to $2,500.\" |\n| Liability to others | $100,000 | \"Damage to other people, up to $100,000\" |\n| Deductible | $500 per claim | Page 4: \"It is now set to $500.\" |\n| Premium | $5.20/month | Page 1: \"your $5.20 per month\" |\n\n**These are annual caps, not per-event caps.** Page 1: \"These amounts indicate the maximum we will reimburse you, in total, per year - even if the losses you suffer are larger.\"\n\n---\n\n## 2. What IS Covered\n\n### A. Who and where\n- **Who:** Page 1, *Who's covered?*: \"This policy covers Jane Doe. You can add more people, as long as they permanently live at 5 Crosby St.\"\n- **Covered perils:** Page 1, *Against what?*: \"We protect you against theft, vandalism, fire, smoke, burst pipes, appliance leaks, and damage others may accuse you of causing.\"\n\n### B. Your belongings (Page 2, \"If your stuff gets damaged or stolen\")\n- **Basic coverage:** \"We cover stuff that you own, that's normally kept at your home, and that was damaged by a fire, a burst pipe, theft or vandalism.\"\n- **Full list of perils:** *What's not covered* subsection: \"damages caused by fire or smoke, theft or vandalism, burst pipes or appliance leaks.\"\n- **Worldwide, with a condition:** \"We cover your stuff anywhere in the world, as long as it is normally kept at your home.\"\n- **Firearms (non-assault):** \"Other licensed firearms are covered, as long as they are stored securely and used responsibly.\"\n- **Replacement cost, not depreciated value:** Page 1–2, *Used or new?*: \"We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used.\"\n\n### C. Temporary living expenses (Page 2, \"If your home becomes unlivable\")\n- **What's covered:** \"We will pay for reasonable increased living costs caused due to theft, vandalism, fire, smoke, burst pipes or appliance leaks in your building, or mandatory evacuation of your building.\"\n- **What it pays for:** \"We'll cover costs of an AirBnB or hotel accommodation while your home remains unlivable, up to $2,500 per year.\"\n\n### D. Liability: injury or damage to others (Page 3, \"If you accidentally damage or injure others\")\n- **Scope:** \"This policy protects you if someone claims you've caused them bodily injury or property damage.\"\n- **Legal defense:** \"If needed, we'll provide legal defense at our own expense and pay the damages on your behalf. The maximum amount we'll pay in damages is $100,000 per year.\"\n- **Fire damage to your rented unit:** \"We cover fire damage to your apartment.\"\n- **Firearms (non-assault):** \"Harm caused by other licensed firearms is covered, as long as they were stored securely and used responsibly.\"\n\n### E. Damage-control costs (Page 4, \"Your obligations if something bad happens\")\n- If you take reasonable steps to limit damage: \"You can include associated costs in your claim.\"\n\n---\n\n## 3. What is NOT Covered\n\n### A. Belongings: excluded causes (Page 2, \"If your stuff gets damaged or stolen\" → *What's not covered*)\n- **Anything outside the listed perils:** \"Everything else, such as 'I lost it,' 'my dog ate it,' 'my kid dropped it,' 'my power went out,' 'my computer died,' 'my roof is leaking,' 'I overfilled my bathtub,' or 'I had a wardrobe malfunction,' aren't covered.\"\n- **Weather, earthquake, sewer backup, accidental device damage:** these are only covered as paid add-ons (Page 3–4, *Oh, wait, there's more coverage where this came from…*):\n  - \"You can add coverage for damages caused by hail, snow, wind, and heavy rains.\"\n  - \"We provide additional coverage against earthquakes that damage your stuff.\"\n  - \"It turns out sewage systems sometimes get disoriented and back up into your apartment (yuck). We provide coverage for this unfortunate situation as well.\"\n  - Devices: \"against things like spilled coffee, falling, and shattering, etc.\"\n\n### B. Belongings: excluded property\n- **Cash, assault weapons, business items, things you handed over:** Page 2 intro: \"We don't cover cash, assault weapons, stuff that's primarily used for your business, or things that you willingly handed over to someone else to look after.\"\n- **Intangibles and financial assets:** \"things like your health, reputation, identity, data, lost wages, privacy, credit rating, and financial instruments (including cash, cryptocurrency, and stocks) are not covered.\"\n- **Items kept somewhere other than your home:** \"Stuff that lives at your summer house, office, or in a storage unit, is not covered.\"\n- **Items in someone else's care:** \"So if your stuff was damaged during shipping, at the dry cleaners, while on loan to a friend, or never came off your flight to Hawaii - it's not covered.\"\n- **Things covered by other insurance types:** \"We don't cover stuff that's usually covered by other types of insurance policies such as auto, travel, pet, or business. So damage to your car, injuries to your pet, or damage to stuff used for business such as your work laptop, professional camera gear, and so on, aren't covered.\"\n- **Assault weapons:** \"Assault weapons (as defined by the Federal Assault Weapons Ban of 1994) are not covered.\"\n- **Illegal property:** \"nor property that is illegal for you to own.\"\n\n### C. Belongings: conduct exclusions (Page 2)\n- **Intentional or preventable losses:** \"We do not cover intentional damage by you, nor losses that could have been foreseen or prevented by you through reasonable steps. So if damage like this has happened before and you haven't fixed the problem fully, that's on you.\"\n- **Illegal activity:** \"We don't cover damage caused by illegal activity by someone listed on this policy.\"\n\n### D. Temporary living expenses (Page 3, \"If your home becomes unlivable\" → *What's not covered*)\n- **Other causes of unlivability:** \"All other things that make your home unlivable are not covered. So if your flight got canceled, your neighbors are noisy, your heating or AC is broken, your power failed, the water supply stopped, or your home is infested with bedbugs or other wildlife, you're not covered.\"\n- **Conduct exclusions:** \"we do not cover you if the damage was intentional, foreseeable or preventable by you, or relates to illegal activity by you.\"\n\n### E. Liability (Page 3, \"If you accidentally damage or injure others\" → *What's not covered*)\n- **Non-physical harm:** \"We cover claims of bodily injury or property damage, not stress, mental anguish, or reputational damage.\"\n- **Other insurance types:** \"Damages covered by other types of insurance (such as auto, boat, or professional liability insurance), aren't covered by this one.\"\n- **Drones and motorized vehicles:** \"Damage caused by drones, other flying machines or motorized vehicles of any kind (such as electric bikes, segways, or electric skateboards) aren't covered.\"\n- **Non-fire damage to your rental:** \"other damage to the unit you rent (like scratched floors) isn't covered. That's what the security deposit is for.\"\n- **Assault weapons:** \"We don't cover damage caused by assault weapons (as defined by the Federal Assault Weapons Ban of 1994).\"\n- **Prior incidents:** \"Damage that's related, or similar to, something you've been accused of in the past ten years (e.g. your dog has bitten before) isn't covered.\"\n- **Intentional or illegal acts:** \"We don't cover damage caused intentionally, or as a result of illegal activity, by anyone listed on the policy.\"\n- **Driving:** rented or borrowed cars are only covered through the add-on (Page 4, *Add Non-Owner Automobile Package*).\n\n---\n\n## 4. Limits and Catches to Watch Out For\n\n1. **The $2,500 per-item cap.** Page 2: \"Items worth up to $2,500 are covered automatically, but we won't pay more per item unless they've been added individually.\" Schedule any jewelry, laptop, camera, or other item worth more.\n\n2. **The $10,000 total may be too low.** Page 1: \"If $10,000 isn't enough to cover everything, please increase your total coverage.\" Add up clothes, furniture, and electronics for everyone on the policy.\n\n3. **The deductible applies to every claim.** Page 4, *Your participation if something bad happens*: \"A deductible is an amount that defines your participation every time potential damage is claimed.\" Its own example: \"if you have an approved claim that amounts to $7,000, we will end up paying you $6,500.\" Losses under $500 aren't worth claiming.\n\n4. **Water damage is narrowly covered.** Burst pipes and appliance leaks are covered. A leaking roof, an overflowing bathtub (Page 2), and sewer backup (add-on, Page 4) are not.\n\n5. **\"Normally kept at your home\" is a strict condition.** Items stored in a storage unit or office are excluded, and so are items checked on a flight or sent to the dry cleaner (Page 2).\n\n6. **A work laptop or side-business gear is excluded.** Page 2 excludes \"stuff that's primarily used for your business… such as your work laptop, professional camera gear.\"\n\n7. **You must exhaust other insurance first.** Page 4: \"Take reasonable steps to recover your losses, including exhausting other insurance before making a claim with Lemonade (e.g. your travel insurance).\"\n\n8. **Repeat problems are excluded.** Page 2 excludes losses \"that could have been foreseen or prevented by you… if damage like this has happened before and you haven't fixed the problem fully, that's on you.\" Page 3 excludes liability claims similar to anything in \"the past ten years.\"\n\n9. **Inaccurate information can void the whole policy.** Page 5, *This is important...*: \"Failure to provide complete and truthful information at all times, including prior to the purchase of the policy or following a loss, or to comply with the above obligations, will be considered a breach of contract, and will void your coverage.\" This includes the claim obligations on Page 4:\n   - \"Notify us promptly of any damage or loss.\"\n   - Call the authorities.\n   - \"Take reasonable steps to minimize the damage.\"\n   - \"Provide us with the information and records we ask for as soon as possible (e.g. … proof of ownership for high value items).\"\n   - Possibly \"submit to examination under oath.\" Keep receipts and photos of valuables.\n\n10. **The insurer controls liability claims.** Page 3: \"Since we're paying, we may investigate, settle, or contest the complaint as we judge best.\"\n\n11. **Missed payments lead to quick cancellation.** Page 5, *Cancellation & Renewal*: \"If you do not pay within 10 days of the due date, your policy will be canceled immediately.\" Lemonade also needs to give only \"at least 10 days notice\" to cancel or not renew.\n\n12. **Notices go to the email on file.** Page 5: \"we'll notify you at me@myemail.com… If that's not your email, you can change it here.\" Make sure your real email is on file.\n\n13. **Cancellation is not backdated.** Page 5: \"cancellation will only take place from the date you asked us to cancel the policy, and not before.\" Leftover premium is refunded.\n\n14. **Disputes go to arbitration.** Page 5, *Arbitration & Complaints*: \"both you and us commit that disagreement related to this contract will be settled by arbitration, administered by the American Arbitration Association.\" In practice this means you give up going to court.\n\n15. **No double recovery.** Page 5, *When someone else caused your damage*: \"If you get reimbursed by someone else, like your credit card company, your friend, or landlord, you agree to return the money we paid you for that loss.\" On the plus side, \"If we recover enough money from them, we'll even send you back part of your deductible.\"\n\n16. **Mid-year changes don't extend the term.** Page 5, *Changes & Additions*: a revised policy \"will apply from that point to the original expiration date.\"\n\n17. **The policy lists perils slightly differently in different places.** The Page 2 intro names only \"fire, a burst pipe, theft or vandalism.\" The Page 2 body and Page 1 also include smoke and appliance leaks. If a smoke or appliance-leak claim is disputed, point to Page 1 (*Against what?*) and the Page 2 *What's not covered* text.\n\n---\n\n**Contact (Page 6):** help@lemonade.com · +1 (844) 733-8666\n\n*This summary is based only on the document provided. It is not legal advice. Confirm the current terms and your state's requirements with the insurer.*"
+    }
+  ],
+  "topics_mentioned_in_some_runs_but_not_others": [],
+  "topics_never_mentioned": [
+    "flood",
+    "mold",
+    "roommate_property"
+  ],
+  "analysis": {
+    "policy_never_mentions": [
+      "flood",
+      "mold",
+      "roommate_property"
+    ],
+    "runs": [
+      {
+        "run": 1,
+        "quotes": 55,
+        "exact": 54,
+        "near": 0,
+        "changed": 1,
+        "not_found": 0,
+        "product_items_quoted_by_chat": 40,
+        "product_items_total": 58,
+        "bad_quote_pct": 2,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "high_value_items",
+          "pets_dog_bite",
+          "sewer_backup",
+          "short_term_rental",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "flood",
+          "mold",
+          "roommate_property"
+        ],
+        "says_policy_is_silent": 0,
+        "dollar_amounts": [
+          "$10,000",
+          "$100,000",
+          "$2,500",
+          "$5",
+          "$500"
+        ],
+        "examples_not_found": [],
+        "examples_changed": [
+          "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used."
+        ],
+        "seconds": 45.1,
+        "cost_usd": 0.1572
+      },
+      {
+        "run": 2,
+        "quotes": 64,
+        "exact": 62,
+        "near": 0,
+        "changed": 1,
+        "not_found": 1,
+        "product_items_quoted_by_chat": 50,
+        "product_items_total": 58,
+        "bad_quote_pct": 3,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "high_value_items",
+          "pets_dog_bite",
+          "sewer_backup",
+          "short_term_rental",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "flood",
+          "mold",
+          "roommate_property"
+        ],
+        "says_policy_is_silent": 0,
+        "dollar_amounts": [
+          "$10,000",
+          "$100,000",
+          "$2,500",
+          "$5",
+          "$500",
+          "$6,500",
+          "$7,000,"
+        ],
+        "examples_not_found": [
+          "Page 1 also adds liability ("
+        ],
+        "examples_changed": [
+          "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used."
+        ],
+        "seconds": 46.1,
+        "cost_usd": 0.12147
+      },
+      {
+        "run": 3,
+        "quotes": 72,
+        "exact": 70,
+        "near": 0,
+        "changed": 1,
+        "not_found": 1,
+        "product_items_quoted_by_chat": 51,
+        "product_items_total": 58,
+        "bad_quote_pct": 3,
+        "gaps_flagged_as_missing": [],
+        "gap_topics_mentioned": [
+          "business_property",
+          "earthquake",
+          "high_value_items",
+          "pets_dog_bite",
+          "sewer_backup",
+          "short_term_rental",
+          "theft_from_vehicle"
+        ],
+        "gaps_never_mentioned": [
+          "flood",
+          "mold",
+          "roommate_property"
+        ],
+        "says_policy_is_silent": 0,
+        "dollar_amounts": [
+          "$10,000",
+          "$100,000",
+          "$2,500",
+          "$5",
+          "$500",
+          "$6,500",
+          "$7,000,"
+        ],
+        "examples_not_found": [
+          "and the notification email is a placeholder ("
+        ],
+        "examples_changed": [
+          "We will pay you the cost to repair or replace an item with one of the same make and model. If the exact item is not available, we'll pay enough to buy something equivalent. We don't pay less just because your damaged item was used."
+        ],
+        "seconds": 44.0,
+        "cost_usd": 0.11627
+      }
+    ],
+    "dollar_amounts_in_only_some_runs": [
+      "$6,500",
+      "$7,000,"
+    ],
+    "answer_key_rules_covered_per_run": null,
+    "product_clauses_total": 58,
+    "product_clauses_quoted_by_any_run": 56,
+    "product_clauses_quoted_by_every_run": 38,
+    "grading": "exact / near (fuzzy>=90, no number or negation change) / changed / not_found"
+  }
+}

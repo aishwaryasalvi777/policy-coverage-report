@@ -1,0 +1,37 @@
+{
+  "key": "ba61839898a2_qa.v1_f8ed843ed5",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:a50c20301cff77fe|items:6616ba6b7ae75670",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 915,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37182,
+    "cost_usd": 0.31972,
+    "latency_ms": 8891
+  },
+  "output": {
+    "verdict": "covered",
+    "explanation": "Yes. The policy pays reasonable medical bills for someone hurt by an animal you own or look after, even away from your home, no matter who was at fault. It pays up to the \"each person\" medical limit on your declarations page, and the treatment must happen within three years of the bite. If the bills are bigger or the neighbour sues you, your liability coverage pays damages and a lawyer, up to your liability limit. It would not pay if you set the dog on the neighbour on purpose, or if the neighbour lives in your household.",
+    "cited_item_ids": [
+      "i162",
+      "i161",
+      "i159",
+      "i160",
+      "i194",
+      "i139",
+      "i140",
+      "i163",
+      "i164",
+      "i185",
+      "i189",
+      "i190"
+    ],
+    "ask_agent": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": "635bf5838e54_qa.v1_8123ffb0bd",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:0207171354cd3d3e|items:45df0f4ebe5126f7",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 926,
+    "cache_read_tokens": 10973,
+    "cache_write_tokens": 603,
+    "cost_usd": 0.02663,
+    "latency_ms": 11870
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "Your laptop is probably covered if it's stolen from your car, but only under certain conditions. The policy covers theft of your things anywhere in the world if they're normally kept at your home, but a work laptop isn't covered at all. A personal laptop gets at most $2,500, minus the $500 deductible, so up to $2,000. The policy won't pay for losses you could have prevented, so theft from a locked car with nothing on display should be covered, but a laptop left in plain sight in an unlocked car could be denied. The policy also doesn't cover things car insurance usually handles, and it doesn't say whether that includes belongings stolen from a car.",
+    "cited_item_ids": [
+      "i06",
+      "i13",
+      "i17",
+      "i03",
+      "i11",
+      "i44",
+      "i20",
+      "i16"
+    ],
+    "ask_agent": "If my personal laptop is stolen from my car, does the rule about things car insurance usually covers apply? And would leaving the car unlocked, or the laptop in view, count as a preventable loss?"
+  }
+}

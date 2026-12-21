@@ -1,0 +1,34 @@
+{
+  "key": "ba61839898a2_qa.v1_83a25478b8",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:a50c20301cff77fe|items:0c89a2e23363dfba",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 574,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37194,
+    "cost_usd": 0.313,
+    "latency_ms": 6985
+  },
+  "output": {
+    "verdict": "covered",
+    "explanation": "Yes. The policy's guest medical coverage pays reasonable medical bills, including hospital and ambulance costs, for someone hurt by an animal you own or are caring for. It pays even if the bite happened away from your home, and it doesn't matter who was at fault. The most it pays for one injured person is the \"each person\" limit on your declarations page, and the treatment has to happen within three years of the bite. If the neighbour sues you or claims more than their bills, your liability coverage can also pay damages you're legally responsible for, up to your liability limit. None of this applies if the neighbour lives in your household, if the dog was involved in a business you run, or if the bite was intentional or criminal.",
+    "cited_item_ids": [
+      "i162",
+      "i159",
+      "i161",
+      "i160",
+      "i194",
+      "i139",
+      "i164",
+      "i172",
+      "i163"
+    ],
+    "ask_agent": null
+  }
+}

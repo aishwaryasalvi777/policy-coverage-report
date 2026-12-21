@@ -1,0 +1,24 @@
+{
+  "key": "ba61839898a2_policy_check.v1_b5c28f8527",
+  "step": "policy_check",
+  "prompt_version": "policy_check.v1",
+  "extra_key": "",
+  "run": {
+    "step": "policy_check",
+    "model": "claude-haiku-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 165,
+    "cache_read_tokens": 867,
+    "cache_write_tokens": 4188,
+    "cost_usd": 0.00136,
+    "latency_ms": 1832
+  },
+  "output": {
+    "is_insurance_policy": true,
+    "policy_type": "renters",
+    "confidence": 0.97,
+    "reason": "This is an Allstate Renters Policy with a table of contents, definitions, and Section I/II coverage terms."
+  }
+}

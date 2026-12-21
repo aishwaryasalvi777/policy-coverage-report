@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+data/
+web/node_modules/
+samples/allstate_ap5_renters.pdf
+.DS_Store
+saved_ai/*.lock
+saved_ai/*.tmp
+*.tsbuildinfo
+web/dist/.vite/
+
+# derived from a private user upload (never publish)
+saved_ai/77c6dc6db85d_*

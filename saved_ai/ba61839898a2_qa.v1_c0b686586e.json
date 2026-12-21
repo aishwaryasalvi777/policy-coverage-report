@@ -1,0 +1,33 @@
+{
+  "key": "ba61839898a2_qa.v1_c0b686586e",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:6f1604470f9f0851|items:0c89a2e23363dfba",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 506,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37128,
+    "cost_usd": 0.31111,
+    "latency_ms": 6446
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on how the water got into your basement. If it came from flooding or surface water, backed up through a sewer or drain, overflowed a sump pump, or seeped in from the ground, your belongings are not covered. The storm being part of the cause doesn't change that. If the storm's wind or hail broke the roof or walls first and rain came in through the opening, or a pipe or appliance suddenly leaked, damage to your belongings is covered, minus your deductible.",
+    "cited_item_ids": [
+      "i71",
+      "i72",
+      "i73",
+      "i74",
+      "i85",
+      "i49",
+      "i59",
+      "i110"
+    ],
+    "ask_agent": "If the water in my basement came through a floor drain, a sump pump, or the foundation walls after the storm, is any of that covered? Does my policy have a sewer or sump pump backup add-on, or can I buy one?"
+  }
+}

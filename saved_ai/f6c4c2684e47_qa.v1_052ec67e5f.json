@@ -1,0 +1,28 @@
+{
+  "key": "f6c4c2684e47_qa.v1_052ec67e5f",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:a50c20301cff77fe|items:c1d36d50e170c4b2",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 483,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 7622,
+    "cost_usd": 0.07167,
+    "latency_ms": 6085
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "The policy can pay for a neighbour hurt at your apartment, but how much depends on where the bite happened and whether you're legally responsible. If your neighbour was at your apartment with your permission, it pays their medical bills up to $1,000, even if you weren't at fault. If they make a claim or sue you and you're found legally responsible, liability coverage pays up to $100,000 for the incident. If the bite happened away from your apartment, the $1,000 medical payment doesn't apply, so only the liability coverage would help, and only if you're legally responsible.",
+    "cited_item_ids": [
+      "i03",
+      "i34",
+      "i35"
+    ],
+    "ask_agent": "Does my policy have any exclusion or limit for dog bites or for my dog's breed? If not, will liability coverage pay my neighbour's medical bills if the bite happened away from my apartment?"
+  }
+}

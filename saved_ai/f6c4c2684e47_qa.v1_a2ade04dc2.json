@@ -1,0 +1,33 @@
+{
+  "key": "f6c4c2684e47_qa.v1_a2ade04dc2",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:2862c07b14da280a|items:c1d36d50e170c4b2",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 535,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 7627,
+    "cost_usd": 0.07275,
+    "latency_ms": 6572
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on how the water got in. If it came from a sudden, accidental leak in a pipe, heating or air conditioning system, or appliance upstairs, your TV is covered. If it was a slow leak that went on for weeks or months, or water backing up through a drain, it isn't covered. If it's covered, you pay the first $500 and the policy pays the cost of a similar new TV with no reduction for age, but only once you actually replace it (until then you may get less). The $3,000 cap on portable electronics may also apply if your TV counts as portable.",
+    "cited_item_ids": [
+      "i13",
+      "i27",
+      "i26",
+      "i04",
+      "i15",
+      "i16",
+      "i22",
+      "i38"
+    ],
+    "ask_agent": "Does the sudden water leak coverage include water from a pipe or appliance in the unit upstairs, and does a TV count as \"portable electronic equipment\" under the $3,000 limit?"
+  }
+}

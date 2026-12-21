@@ -1,0 +1,32 @@
+{
+  "key": "ba61839898a2_qa.v1_176812c577",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:2862c07b14da280a|items:6616ba6b7ae75670",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 995,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37187,
+    "cost_usd": 0.32137,
+    "latency_ms": 11306
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "Your TV is covered if the water came suddenly and by accident from plumbing, heating, air conditioning, sprinklers or a household appliance upstairs, such as a burst pipe or an overflowing tub or washer. It is not covered if the water slowly seeped over time, came from poor upkeep or faulty building work, or backed up through a sewer or drain. Rain coming through the roof is covered only if wind or hail damaged the roof first. If you are covered, your deductible is subtracted, and if you don't replace the TV you're paid its used value after wear and age, not the price of a new one.",
+    "cited_item_ids": [
+      "i47",
+      "i59",
+      "i86",
+      "i72",
+      "i49",
+      "i110",
+      "i120"
+    ],
+    "ask_agent": "If my upstairs neighbor's pipe or appliance suddenly leaked and ruined my TV, what is my deductible, and does my policy pay the full cost of a new TV if I buy one?"
+  }
+}

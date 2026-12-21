@@ -1,0 +1,30 @@
+{
+  "key": "ba61839898a2_qa.v1_c6a32b68f3",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:ceaebd8ea37260c8|items:6616ba6b7ae75670",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 753,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37180,
+    "cost_usd": 0.31647,
+    "latency_ms": 8300
+  },
+  "output": {
+    "verdict": "not_covered",
+    "explanation": "Your policy would not pay for your roommate's bike if your roommate isn't related to you. The policy specifically leaves out belongings of roomers, boarders or tenants who aren't related to an insured person, so your roommate would need their own renters policy to claim it. There's one exception: if the roommate is a relative who lives with you, they count as an insured person. In that case the bike would fall under the policy's theft coverage, minus your deductible, as long as the theft is reported to the police promptly.",
+    "cited_item_ids": [
+      "i44",
+      "i02",
+      "i63",
+      "i64",
+      "i110"
+    ],
+    "ask_agent": null
+  }
+}

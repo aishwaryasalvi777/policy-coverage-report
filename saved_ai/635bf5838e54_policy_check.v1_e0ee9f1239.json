@@ -1,0 +1,24 @@
+{
+  "key": "635bf5838e54_policy_check.v1_e0ee9f1239",
+  "step": "policy_check",
+  "prompt_version": "policy_check.v1",
+  "extra_key": "",
+  "run": {
+    "step": "policy_check",
+    "model": "claude-haiku-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 169,
+    "cache_read_tokens": 867,
+    "cache_write_tokens": 4770,
+    "cost_usd": 0.00155,
+    "latency_ms": 1928
+  },
+  "output": {
+    "is_insurance_policy": true,
+    "policy_type": "renters",
+    "confidence": 0.98,
+    "reason": "This is a sample Lemonade renters insurance policy with declarations, coverage limits, exclusions, and deductible terms."
+  }
+}

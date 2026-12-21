@@ -1,0 +1,33 @@
+{
+  "key": "ba61839898a2_qa.v1_4151403446",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:0207171354cd3d3e|items:0c89a2e23363dfba",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 1092,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37129,
+    "cost_usd": 0.32284,
+    "latency_ms": 11502
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "Your belongings are covered anywhere in the world, including against theft. Laptops fall under the $5,000 total limit for computer equipment, and you pay your deductible first. You have to report the theft to the police promptly, and if another policy (like your car insurance) also covers it, this policy only pays after that one. However, the policy excludes data-handling electronics that can be powered by a car's electricity while they're in the car. If your laptop counts as one of these, it isn't covered when stolen from the car. If it doesn't, the theft is covered up to the limits above. The provided policy sections don't say whether the car has to be locked.",
+    "cited_item_ids": [
+      "i20",
+      "i63",
+      "i37",
+      "i110",
+      "i46",
+      "i64",
+      "i112",
+      "i137"
+    ],
+    "ask_agent": "Does the exclusion for electronics that \"may be powered by electricity from a motorized land vehicle\" apply to a laptop stolen from my car, and does it matter whether the car was locked?"
+  }
+}

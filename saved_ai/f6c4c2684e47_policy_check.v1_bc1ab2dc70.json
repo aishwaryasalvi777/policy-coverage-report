@@ -1,0 +1,24 @@
+{
+  "key": "f6c4c2684e47_policy_check.v1_bc1ab2dc70",
+  "step": "policy_check",
+  "prompt_version": "policy_check.v1",
+  "extra_key": "",
+  "run": {
+    "step": "policy_check",
+    "model": "claude-haiku-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 317,
+    "cache_read_tokens": 867,
+    "cache_write_tokens": 2977,
+    "cost_usd": 0.0011,
+    "latency_ms": 2356
+  },
+  "output": {
+    "is_insurance_policy": true,
+    "policy_type": "renters",
+    "confidence": 0.95,
+    "reason": "This is a renters policy form with declarations, coverage sections, exclusions, and conditions. The text labels itself as a fictional synthetic sample, but it is still insurance policy wording."
+  }
+}

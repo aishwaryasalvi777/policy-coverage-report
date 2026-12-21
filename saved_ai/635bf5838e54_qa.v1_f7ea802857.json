@@ -1,0 +1,35 @@
+{
+  "key": "635bf5838e54_qa.v1_f7ea802857",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:a50c20301cff77fe|items:45df0f4ebe5126f7",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 1077,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 10483,
+    "cost_usd": 0.10672,
+    "latency_ms": 11050
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "The policy protects you when someone claims you caused them bodily injury, which covers your neighbour's medical bills from the bite. It pays up to $100,000 a year in damages and also pays for your lawyer if needed. It won't pay if you were accused of something related or similar in the past ten years (the policy's example is a dog that has bitten before), or if the bite was intentional or tied to illegal activity. It may also refuse if the bite could reasonably have been foreseen or prevented, though that rule appears under the belongings coverage, so it's unclear whether it applies here. The policy's $500 deductible comes off every claim payment, but it doesn't say whether that applies to injury claims from other people.",
+    "cited_item_ids": [
+      "i28",
+      "i29",
+      "i30",
+      "i31",
+      "i37",
+      "i38",
+      "i20",
+      "i44",
+      "i45",
+      "i49"
+    ],
+    "ask_agent": "Does the $500 deductible apply to a dog-bite claim, and would a past complaint about my dog (one that wasn't a bite) count as 'similar' under the ten-year rule?"
+  }
+}

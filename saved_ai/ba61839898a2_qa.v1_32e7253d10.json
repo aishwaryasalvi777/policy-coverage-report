@@ -1,0 +1,35 @@
+{
+  "key": "ba61839898a2_qa.v1_32e7253d10",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:6f1604470f9f0851|items:6616ba6b7ae75670",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 884,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37174,
+    "cost_usd": 0.31904,
+    "latency_ms": 9284
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on how the water got in. If it was floodwater or surface water from outside, a sewer or drain backup, a sump pump overflow, or groundwater seeping in, it is not covered, even though a storm caused it. If the storm's wind or hail first damaged the roof or walls and rain came in that way, or a pipe or appliance suddenly leaked, damage to your belongings is covered after your deductible (not the broken pipe or appliance itself). Any fire, explosion or theft caused by the flooding is still covered.",
+    "cited_item_ids": [
+      "i71",
+      "i72",
+      "i73",
+      "i74",
+      "i85",
+      "i49",
+      "i59",
+      "i60",
+      "i75",
+      "i110"
+    ],
+    "ask_agent": "Based on how the water got into my basement (surface water, drain backup, sump pump, seepage, or storm damage to the walls or roof), is my claim covered, and can I add sewer backup or flood coverage?"
+  }
+}

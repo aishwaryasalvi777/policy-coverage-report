@@ -1,0 +1,1 @@
+Give me a full coverage report for this insurance policy: what is covered, what is not covered, and any limits or catches I should watch out for. Cite the page and section for each point, and quote the exact policy wording.

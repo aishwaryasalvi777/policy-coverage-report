@@ -1,0 +1,32 @@
+{
+  "key": "ba61839898a2_qa.v1_c0e0ddb7e2",
+  "step": "qa",
+  "prompt_version": "qa.v1",
+  "extra_key": "q:2862c07b14da280a|items:0c89a2e23363dfba",
+  "run": {
+    "step": "qa",
+    "model": "claude-opus-5-5",
+    "backend": "claude_cli",
+    "cached": false,
+    "input_tokens": 2,
+    "output_tokens": 582,
+    "cache_read_tokens": 1100,
+    "cache_write_tokens": 37141,
+    "cost_usd": 0.31273,
+    "latency_ms": 6992
+  },
+  "output": {
+    "verdict": "partial",
+    "explanation": "It depends on what caused the leak. If water suddenly escaped or overflowed from plumbing, heating, air conditioning, sprinklers or a household appliance (like a burst pipe or an overflowing washer upstairs), the damage to your TV is covered, but only for sudden, accidental events. If the leak was slow and gradual, or came from poor upkeep or faulty work, it is not covered, and rain coming in is only covered if wind or hail first damaged the roof or walls. If it is covered, you pay your deductible first, and you only get the TV's depreciated value unless you replace it (within 180 days if your policy includes replacement cost).",
+    "cited_item_ids": [
+      "i47",
+      "i59",
+      "i86",
+      "i49",
+      "i110",
+      "i120",
+      "i121"
+    ],
+    "ask_agent": "If my upstairs neighbor's pipe or appliance suddenly leaked and damaged my TV, is that covered as sudden water discharge, and what is my deductible and do I have replacement cost on my declarations page?"
+  }
+}
