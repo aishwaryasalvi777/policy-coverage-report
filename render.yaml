@@ -1,0 +1,8 @@
+# Render Blueprint: one free Docker web service running the public demo.
+services:
+  - type: web
+    name: policy-coverage-report
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/status
+    autoDeploy: true

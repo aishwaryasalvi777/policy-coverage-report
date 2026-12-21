@@ -75,6 +75,7 @@ def status(offline: bool = False):
     return {
         "backend": config.backend(),
         "live_available": config.live_mode(),
+        "public_demo": config.public_demo(),
         "active_runs": manager.active(),
         "models": {
             "policy_check": config.POLICY_CHECK.model,
@@ -151,12 +152,13 @@ def _job_sha(job_id: str) -> str | None:
 
 
 async def _save_upload(file: UploadFile) -> tuple[Path, str]:
-    limit = MAX_UPLOAD_MB * 1024 * 1024
+    max_mb = 5 if config.public_demo() else MAX_UPLOAD_MB
+    limit = max_mb * 1024 * 1024
     data = bytearray()
     while chunk := await file.read(1024 * 1024):
         data += chunk
         if len(data) > limit:
-            raise HTTPException(413, f"File is larger than {MAX_UPLOAD_MB} MB")
+            raise HTTPException(413, f"File is larger than {max_mb} MB")
     UPLOADS.mkdir(parents=True, exist_ok=True)
     path = UPLOADS / f"{hashlib.sha256(data).hexdigest()[:16]}.pdf"
     if not (path.exists() and path.stat().st_size == len(data)):  # same bytes: leave it alone

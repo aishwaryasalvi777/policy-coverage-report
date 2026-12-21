@@ -303,3 +303,16 @@ def test_a_pipeline_that_ends_without_a_result_is_marked_failed(client, monkeypa
     monkeypatch.setattr("policy_report.jobs.pipeline.run", lambda *a, **k: iter([]))
     done = _run(client, sample="synthetic_renters.pdf")
     assert done["status"] == "error" and "without a result" in done["events"][-1]["message"]
+
+
+def test_public_demo_mode_never_allows_live_ai(client, monkeypatch):
+    """On the public host a visitor must never be able to spend the owner's Claude login."""
+    monkeypatch.setenv("POLICY_REPORT_PUBLIC", "1")
+    monkeypatch.setenv("POLICY_REPORT_OFFLINE", "0")
+    monkeypatch.setattr(config, "claude_cli_path", lambda: "/bin/echo")  # pretend a CLI exists
+    monkeypatch.setattr(config, "has_api_credentials", lambda: True)  # ...and an API key
+    st = client.get("/api/status?offline=false").json()
+    assert st["public_demo"] and st["backend"] == "none" and not st["live_available"]
+    # a re-run (which needs live AI) is refused, and so is a brand-new engine="ai" request
+    done = _run(client, sample="synthetic_renters.pdf", offline="false", rerun="true")
+    assert done["status"] == "refused" and done["events"][-1]["code"] == "live_mode_required"

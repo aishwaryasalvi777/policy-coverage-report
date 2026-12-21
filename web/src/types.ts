@@ -122,6 +122,7 @@ export type Sample = { name: string; label: string; description: string; saved_a
 export type Status = {
   backend: "api" | "claude_cli" | "none";
   live_available: boolean;
+  public_demo?: boolean;
   active_runs: number;
   models: Record<string, string>;
 };

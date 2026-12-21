@@ -141,6 +141,15 @@ export default function App() {
         </div>
       </header>
 
+      {status?.public_demo && (
+        <div className="bg-sky-50 border-b border-sky-200 text-sm text-sky-900">
+          <div className="mx-auto max-w-[1500px] px-6 py-2">
+            <b>Public demo.</b> Live AI is switched off here, so you see the saved AI reports for the three sample policies
+            and the no-AI Basic mode for anything you upload. Please don't upload private documents. The first load after a
+            quiet period can take up to a minute.
+          </div>
+        </div>
+      )}
       <main className="flex-1 mx-auto w-full max-w-[1500px] px-6 py-6">
         {view.kind === "home" && (
           <Home

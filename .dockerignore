@@ -1,0 +1,13 @@
+.venv
+.git
+**/__pycache__
+.pytest_cache
+.ruff_cache
+web/node_modules
+web/src
+data
+tests
+docs
+CLAUDE.md
+Makefile
+saved_ai/77c6dc6db85d_*

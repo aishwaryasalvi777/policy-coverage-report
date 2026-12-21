@@ -66,8 +66,16 @@ CLI_TIMEOUT_S = 900  # Opus extraction of a dense 20-page policy can take severa
 FORCE_OFFLINE: ContextVar[bool] = ContextVar("force_offline", default=False)
 
 
+def public_demo() -> bool:
+    """A publicly hosted demo: Live AI is always off (so nobody can spend the owner's Claude
+    login or key) and uploads are capped. Set POLICY_REPORT_PUBLIC=1 on the host."""
+    return os.environ.get("POLICY_REPORT_PUBLIC", "0") == "1"
+
+
 def offline_forced() -> bool:
-    return FORCE_OFFLINE.get() or os.environ.get("POLICY_REPORT_OFFLINE", "0") == "1"
+    return (
+        FORCE_OFFLINE.get() or public_demo() or os.environ.get("POLICY_REPORT_OFFLINE", "0") == "1"
+    )
 
 
 def has_api_credentials() -> bool:
