@@ -14,7 +14,7 @@ make samples             # downloads the missing public samples (the Allstate PD
 make serve               # http://localhost:8000
 ```
 
-Open <http://localhost:8000>. Pick a sample, or drop in a PDF. `make test` runs the 72 tests; they never call an AI and never need a key.
+Open <http://localhost:8000>. Preview a sample and choose Generate report, or drop in a PDF. A file already in Your reports opens its existing report instead of being analysed again. `make test` runs the 90 tests; they never call an AI and never need a key.
 
 The built web UI is committed (`web/dist`). **Node is only needed to change the UI**: `make build-web` (Node 18+).
 
@@ -88,7 +88,7 @@ Model per job (set in one place, `backend/policy_report/config.py`):
 
 | | |
 |---|---|
-| **Implemented and tested** | the whole pipeline; the verifier; Basic mode; saved results with Re-run; background jobs with Stop; Activity; the reports list with delete; Q&A; the AI review of a Basic report; the React UI; the plain-chat baseline test; 72 tests |
+| **Implemented and tested** | the whole pipeline; the verifier; Basic mode; saved results with Re-run; background jobs with Stop; Activity; the reports list with delete; Q&A; the AI review of a Basic report; the React UI; the plain-chat baseline test; 90 tests |
 | **Stand-in** | **Live AI runs through the local Claude Code CLI** (`claude -p`), because no API key was available. The code path for the Anthropic API (streaming, server-side fallbacks, prompt caching) is written against the SDK's signatures but **has not been run against the real API**. Every number in this repo came from the CLI path |
 | **Synthetic data** | `synthetic_renters.pdf` is fictional and labelled so on every page. The other samples are public documents |
 | **Deferred** | OCR for scans; other policy types; policy comparison, renewal diff, the agent/business version, claim-denial checks; sign-in and multiple users; a persistent job queue (jobs are forgotten on restart; reports and saved AI results are kept); the "AI reviews the Basic rules" side report (specified in `CLAUDE.md`) |
@@ -104,7 +104,7 @@ Model per job (set in one place, `backend/policy_report/config.py`):
 
 ## Tests
 
-`make test` (72 tests, ~10 s, free): the verifier (including the attacks a separate review found: a dropped "not", a changed dollar figure, a match starting inside a word, an amount written in words), the Q&A guard, Basic mode, the three tiers and the Offline backup, one-call-per-result under concurrent requests (3 simultaneous Re-runs → 1 call), Stop really ending a process, the whole HTTP API end to end (offline), delete, and **sample integrity** (every AI sample still has a saved result under its current bytes; `make samples` never changes a sample).
+`make test` (90 tests, ~10 s, free): the verifier (including the attacks a separate review found: a dropped "not", a changed dollar figure, a match starting inside a word, an amount written in words), the Q&A guard, Basic mode, the three tiers and the Offline backup, one-call-per-result under concurrent requests (3 simultaneous Re-runs → 1 call), Stop really ending a process, the whole HTTP API end to end (offline), delete, and **sample integrity** (every AI sample still has a saved result under its current bytes; `make samples` never changes a sample).
 
 ## Dependencies
 

@@ -118,7 +118,18 @@ export type Compare = {
   ai_doc_id: string;
 };
 
-export type Sample = { name: string; label: string; description: string; saved_ai: boolean };
+export type Sample = {
+  name: string;
+  label: string;
+  description: string;
+  group: "policy" | "refusal";
+  purpose: string;
+  expected: string;
+  source: string;
+  sha256: string;
+  pages: number;
+  saved_ai: boolean;
+};
 export type Status = {
   backend: "api" | "claude_cli" | "none";
   live_available: boolean;

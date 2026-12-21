@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import asyncio
 import hashlib
+from dataclasses import asdict, dataclass
 from functools import lru_cache
 from pathlib import Path
 
@@ -48,13 +49,42 @@ UPLOADS = config.DATA_DIR / "uploads"
 MAX_UPLOAD_MB = 20
 ENGINES = {"auto", "ai", "basic"}
 
+
+@dataclass(frozen=True)
+class SampleInfo:
+    label: str
+    description: str  # what the file is
+    group: str  # "policy": should produce a report | "refusal": should be refused
+    purpose: str  # why it is in the demo
+    expected: str  # what a reviewer should see
+    source: str
+
+
 SAMPLES = {
-    "lemonade_renters_2.0.pdf": ("Lemonade Renters Policy 2.0", "Plain-English policy, the easy case (GNU FDL)."),
-    "allstate_ap5_renters.pdf": ("Allstate AP5 Renters (sample)", "Dense 20-page traditional policy, the hard case (Nevada DOI public sample)."),
-    "synthetic_renters.pdf": ("Harborline HR-1 (synthetic)", "Fictional policy with an answer key, used to measure accuracy."),
-    "not_a_policy_flyer.pdf": ("Insurance flyer (not a policy)", "Hard case: insurance marketing, should be refused by the AI check."),
-    "not_a_policy_menu.pdf": ("Diner menu (not a policy)", "Hard case: refused by the free keyword check."),
-    "invalid_scanned.pdf": ("Scanned page (no text layer)", "Hard case: image-only PDF, refused before any AI call."),
+    "lemonade_renters_2.0.pdf": SampleInfo(
+        "Lemonade Renters Policy 2.0", "A real renters policy written in plain English.", "policy",
+        "Typical case", "A full report: covered, not covered, watch-outs and gaps.",
+        "Public, GNU Free Documentation License"),
+    "allstate_ap5_renters.pdf": SampleInfo(
+        "Allstate AP5 Renters", "A dense 20-page traditional policy with legal wording.", "policy",
+        "Hard case", "A long report with many limits and exclusions, each linked to its clause.",
+        "Public sample, Nevada Division of Insurance"),
+    "synthetic_renters.pdf": SampleInfo(
+        "Harborline HR-1", "A fictional 3-page policy written for this demo.", "policy",
+        "Accuracy check", "Every rule in the hand-written answer key (23 of 23) appears in the report.",
+        "Synthetic, labelled as such inside the PDF"),
+    "not_a_policy_flyer.pdf": SampleInfo(
+        "Insurance flyer", "Marketing for renters insurance, not a policy.", "refusal",
+        "Should be refused", "Refused by the AI policy check: it talks about insurance but has no terms.",
+        "Synthetic"),
+    "not_a_policy_menu.pdf": SampleInfo(
+        "Diner menu", "A restaurant menu.", "refusal",
+        "Should be refused", "Refused by the free keyword check, before any AI call.",
+        "Synthetic"),
+    "invalid_scanned.pdf": SampleInfo(
+        "Scanned page", "An image-only PDF with no text layer.", "refusal",
+        "Should be refused", "Refused before any AI call: there is no text to verify quotes against.",
+        "Synthetic"),
 }  # fmt: skip
 
 QUESTIONS = [
@@ -165,13 +195,35 @@ def status(offline: bool = False):
 
 @app.get("/api/samples")
 def samples():
+    """The sample library. sha256 lets the UI see that a sample is already in Your reports
+    (same bytes = same report) and open that report instead of starting a new job."""
     out = []
-    for name, (label, desc) in SAMPLES.items():
+    for name, info in SAMPLES.items():
         path = config.SAMPLES_DIR / name
         if path.exists():
-            saved = extractor.has_saved_sha(_sha(path))
-            out.append({"name": name, "label": label, "description": desc, "saved_ai": saved})
+            sha = _sha(path)
+            out.append(
+                {"name": name, **asdict(info), "sha256": sha, "pages": _pages(str(path)),
+                 "saved_ai": extractor.has_saved_sha(sha)}
+            )  # fmt: skip
     return out
+
+
+@lru_cache(maxsize=32)
+def _pages(path: str) -> int:
+    with pymupdf.open(path) as d:
+        return d.page_count
+
+
+@app.get("/api/samples/{name}/pdf")
+def sample_pdf(name: str):
+    """Preview a sample before analysing it. Only the listed samples, never an arbitrary path."""
+    if name not in SAMPLES or not (config.SAMPLES_DIR / name).exists():
+        raise HTTPException(404, "Unknown sample")
+    return FileResponse(
+        config.SAMPLES_DIR / name, media_type="application/pdf",
+        headers={"Content-Disposition": f'inline; filename="{name}"'},
+    )  # fmt: skip
 
 
 @app.get("/api/library")
@@ -298,7 +350,7 @@ async def start_job(
     if sample:
         if sample not in SAMPLES or not (config.SAMPLES_DIR / sample).exists():
             raise HTTPException(404, "Unknown sample")
-        path, filename, label = config.SAMPLES_DIR / sample, sample, SAMPLES[sample][0]
+        path, filename, label = config.SAMPLES_DIR / sample, sample, SAMPLES[sample].label
     elif file is not None:
         path, filename = await _save_upload(file)
         label = filename

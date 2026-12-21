@@ -199,6 +199,7 @@ function Main({ authRequired, onLoggedOut }: { authRequired: boolean; onLoggedOu
             onRun={(i, label) => run(i, label)}
             onOpenReport={(d) => openReport(d)}
             onDeleted={refreshLists}
+            onDuplicate={(name) => toast(`${name} is already in Your reports, so its existing report is open. Use Re-run in the report to analyse it again.`)}
           />
         )}
         {view.kind === "job" && (

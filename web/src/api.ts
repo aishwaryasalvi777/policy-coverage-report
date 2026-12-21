@@ -50,6 +50,7 @@ export const getCompare = (id: string) => fetch(`/api/docs/${id}/compare`).then(
 export const getMeta = (id: string) => fetch(`/api/docs/${id}/meta`).then((r) => json<{ pages: PageMeta[] }>(r));
 export const getQuestions = (id: string) =>
   fetch(`/api/docs/${id}/questions`).then((r) => json<{ question: string; saved: boolean }[]>(r));
+export const samplePdfUrl = (name: string) => `/api/samples/${encodeURIComponent(name)}/pdf`;
 export const pageUrl = (id: string, n: number) => `/api/docs/${id}/page/${n}.png?dpi=110`;
 
 export const ask = (doc_id: string, question: string, offline: boolean) =>
@@ -89,3 +90,10 @@ export const getSession = () => fetch("/api/session").then((r) => json<Session>(
 export const login = (username: string, password: string) =>
   post("/api/login", { username, password }).then((r) => json<{ logged_in: boolean }>(r));
 export const logout = () => post("/api/logout", {}).then((r) => json<{ logged_in: boolean }>(r));
+
+/** SHA-256 of a file, in the browser: lets the UI spot a PDF that is already in Your reports. */
+export async function sha256Hex(file: File): Promise<string | null> {
+  if (!window.crypto?.subtle) return null; // not a secure context: just upload it
+  const digest = await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
+}

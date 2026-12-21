@@ -316,3 +316,27 @@ def test_public_demo_mode_never_allows_live_ai(client, monkeypatch):
     # a re-run (which needs live AI) is refused, and so is a brand-new engine="ai" request
     done = _run(client, sample="synthetic_renters.pdf", offline="false", rerun="true")
     assert done["status"] == "refused" and done["events"][-1]["code"] == "live_mode_required"
+
+
+def test_sample_library_lists_details_and_previews_only_listed_files(client):
+    samples = {s["name"]: s for s in client.get("/api/samples").json()}
+    syn = samples["synthetic_renters.pdf"]
+    assert syn["group"] == "policy" and syn["pages"] == 3 and len(syn["sha256"]) == 64
+    assert samples["not_a_policy_menu.pdf"]["group"] == "refusal"
+    r = client.get("/api/samples/synthetic_renters.pdf/pdf")
+    assert r.status_code == 200 and r.headers["content-type"] == "application/pdf"
+    assert client.get("/api/samples/pyproject.toml/pdf").status_code == 404
+    assert client.get("/api/samples/..%2Fpyproject.toml/pdf").status_code == 404
+
+
+def test_a_sample_already_analysed_has_the_same_sha_as_its_library_entry(client):
+    """The UI opens the existing report instead of starting a new job: it matches by sha256."""
+    done = _run(client, sample="synthetic_renters.pdf")
+    doc_id = done["events"][-1]["doc_id"]
+    sha = next(
+        s["sha256"]
+        for s in client.get("/api/samples").json()
+        if s["name"] == "synthetic_renters.pdf"
+    )
+    entry = next(e for e in client.get("/api/library").json() if e["sha256"] == sha)
+    assert entry["ai"]["doc_id"] == doc_id
