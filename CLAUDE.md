@@ -44,6 +44,13 @@ Claude Code helpers: use the `Explore` subagent on **haiku** for code search. Do
 - AI calls go through `llm.py`. It owns both backends (Anthropic API, permanent; local `claude -p` CLI, **temporary local stand-in** until there is an API key), the saved results (key = `sha256(pdf)` + step + model + prompt version, plus a question + items fingerprint for Q&A), a per-result file lock (one live call per result, across processes), token/cost logging, and stop-reason checks.
 - Prompts are versioned text files in `backend/policy_report/prompts/`. **Bump the version in `config.py` when a prompt changes** (this invalidates its cache).
 - Report assembly is pure code over stored rows, so it is identical on every run.
+- **Long policies (> `CHUNK_MIN_WORDS` = 12,000 words) are read in parallel parts.** `chunker.py` (pure code) splits them into ~8,000-word page chunks that share 1 page with the next. Each chunk also gets an outline of the whole policy's headings. `extractor.py` reads up to `EXTRACT_MAX_PARALLEL` (6) at once, with the same model and effort, prompt `extract.v1` + `extract_chunk.v1`. Code merges the results.
+  - The merge drops an item only when it repeats the previous part's item on their shared page (same kind, page, numbers and quote), and every drop is logged. Never widen this: a wrongly merged item is a lost exclusion.
+  - Any part that still fails after one retry fails the whole extraction (never a partial report). Finished parts stay saved, and Re-run reuses parts saved after the last complete result.
+  - Worker threads run in `contextvars.copy_context()` so Stop, progress notes and the user's key reach them. Keep that for any new threaded AI work.
+  - Saved results: per-chunk keys plus a merged file. `has_saved` and `has_saved_sha` share one rule (single or merged), and a long policy saved by an older one-call read still loads.
+  - Short policies (every bundled sample) use the single call, unchanged. `MAX_PAGES` is still 80.
+  - Tests: `tests/test_chunker.py`, `tests/test_extract_merge.py`. Rationale: `docs/DECISIONS.md` (2026-12-21 16:52).
 
 ## Commands
 ```
