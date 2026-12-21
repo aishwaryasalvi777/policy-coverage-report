@@ -33,6 +33,9 @@ class StepModel:
 # One model per job — see CLAUDE.md for the reasoning.
 POLICY_CHECK = StepModel("claude-haiku-5-5", "low", 2_000, "policy_check.v1", False)
 EXTRACTION = StepModel("claude-opus-5-5", "high", 64_000, "extract.v1", True)
+# Long policies: the same model and effort, one call per page chunk, run in parallel.
+# The system prompt is extract.v1 + this addendum; both versions are in the cache key.
+EXTRACTION_CHUNK = StepModel("claude-opus-5-5", "high", 64_000, "extract_chunk.v1", True)
 QA = StepModel("claude-opus-5-5", "medium", 8_000, "qa.v1", True)
 BASELINE = StepModel("claude-opus-5-5", "medium", 16_000, "baseline.v1", True)
 
@@ -57,6 +60,14 @@ QUOTE_MIN_WORDS = 4  # shorter quotes are too weak to count as evidence
 # Measured: Allstate 11,634 words → 8.4 min with Opus at high effort (~1,400 words/min).
 LIVE_AI_MAX_WORDS = 12_000
 LIVE_AI_WORDS_PER_MIN = 1_400
+
+# Parallel extraction of long policies. Above CHUNK_MIN_WORDS the policy is split into page
+# chunks of about CHUNK_TARGET_WORDS (1 page of overlap), at most EXTRACT_MAX_PARALLEL at once.
+# Below it, the single call (and its existing saved results) is unchanged.
+CHUNK_MIN_WORDS = 12_000
+CHUNK_TARGET_WORDS = 8_000
+EXTRACT_MAX_PARALLEL = 6
+CHUNK_OVERHEAD_MIN = 1  # estimate: start-up + the slowest chunk running a little long
 
 
 CLI_TIMEOUT_S = 900  # Opus extraction of a dense 20-page policy can take several minutes

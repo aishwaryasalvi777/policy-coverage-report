@@ -78,7 +78,7 @@ def run(
             raise LiveModeRequired("Re-run needs Claude (Live mode).")
         needs_live_read = chosen == "ai" and (rerun or not extractor.has_saved(doc))
         if needs_live_read and words > config.LIVE_AI_MAX_WORDS and not confirm_large:
-            minutes = max(1, round(words / config.LIVE_AI_WORDS_PER_MIN))
+            minutes = extractor.estimate_minutes(doc)
             yield {
                 "type": "refused",
                 "code": "large_document",
