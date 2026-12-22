@@ -2,7 +2,7 @@
 
 **MiraFlores AI Engineer (Tax) take-home · Aishvarya**
 
-Live prototype: <https://policy-coverage-report.onrender.com> · Video walkthrough: [Google Drive](https://drive.google.com/file/d/1iPiay2wIazR_x4GqKhx6ouiM-Hz0onjr/view?usp=drive_link) · Source code and README: <https://github.com/aishwaryasalvi777/policy-coverage-report>
+Live prototype: <https://policy-coverage-report.onrender.com> · Video walkthrough: [Google Drive](https://drive.google.com/drive/folders/1TMxTwKnU-3tH2DVbpiPgXSOd_ZgdinsJ?usp=drive_link) · Source code and README: <https://github.com/aishwaryasalvi777/policy-coverage-report>
 
 > **In one line:** upload a renters-insurance policy PDF and get a plain-English report of what is covered, what is not, the catches, and what the policy never mentions. Every line is backed by a clause that code has verified in the PDF, and the tool refuses rather than guesses.
 
