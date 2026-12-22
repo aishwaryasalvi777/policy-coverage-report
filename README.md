@@ -136,7 +136,7 @@ Uploaded files are stored locally in `data/uploads/` and never leave the machine
 
 ## Time spent
 
-About 1.5 hours of wall-clock work with Claude Code doing the typing: the build on the evening of 20 Dec (about 22:30 to 23:30) and a finishing pass on 21 Dec (about 14:40 to 15:15: the baseline test, README, write-up, and the fixes from a second code review). That includes waiting on live AI runs of 2 to 8 minutes and excludes the planning conversation that produced the brief. It reflects AI-assisted speed, not how long this would take by hand.
+About 3 hours, covering the build, the UI, the live deployment, the login and the API-key option, with Claude Code doing the typing.
 
 ## What to investigate next
 

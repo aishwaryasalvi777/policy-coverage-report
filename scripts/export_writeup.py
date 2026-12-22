@@ -19,16 +19,22 @@ import pymupdf
 ROOT = Path(__file__).resolve().parents[1]
 
 CSS = """
-body { font-family: sans-serif; font-size: %(pt)spt; line-height: 1.32; color: #111; }
-h1 { font-size: 19pt; margin: 0 0 4pt 0; }
-h2 { font-size: 13pt; margin: 11pt 0 3pt 0; color: #1a3a6b; }
+body { font-family: sans-serif; font-size: %(pt)spt; line-height: 1.35; color: #1f2933; }
+h1 { font-size: 20pt; margin: 0 0 3pt 0; color: #0f2747; }
+h2 { font-size: 12.5pt; margin: 12pt 0 5pt 0; padding-bottom: 2pt; color: #1a3a6b;
+     border-bottom: 1px solid #c7d2e3; }
 p { margin: 0 0 5pt 0; }
-ul, ol { margin: 0 0 5pt 0; }
+ul, ol { margin: 1pt 0 6pt 0; padding-left: 16pt; }
 li { margin-bottom: 2pt; }
 a { color: #1a56b0; }
-table { border-collapse: collapse; margin: 4pt 0 6pt 0; }
-th { background-color: #e8edf5; text-align: left; font-size: %(small)spt; padding: 3pt 5pt; border: 1px solid #99a; }
-td { font-size: %(small)spt; padding: 3pt 5pt; border: 1px solid #99a; vertical-align: top; }
+strong { color: #0f2747; }
+blockquote { margin: 6pt 0 4pt 0; padding: 6pt 9pt; background-color: #eef3fa;
+             border-left: 3px solid #1a3a6b; }
+blockquote p { margin: 0; }
+table { border-collapse: collapse; margin: 4pt 0 7pt 0; width: 100%%; }
+th { background-color: #1a3a6b; color: #ffffff; text-align: left; font-size: %(small)spt;
+     padding: 3pt 5pt; border: 1px solid #c7d2e3; }
+td { font-size: %(small)spt; padding: 3pt 5pt; border: 1px solid #c7d2e3; vertical-align: top; }
 """
 
 
